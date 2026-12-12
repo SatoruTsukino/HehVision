@@ -36,6 +36,20 @@
   border-radius: var(--bubble-radius-small);
 }
 
+/* DM right-side user profile panel (prevent corner clipping) */
+[class*='profilePanel_'],
+[class*='user-profile-sidebar'],
+[class*='userProfileOuter_'] {
+  border-radius: var(--bubble-radius-big) !important;
+  overflow: hidden !important;
+  margin: 10px 10px 15px 0 !important;
+}
+
+[class*='userProfileInner_'] {
+  border-radius: var(--bubble-radius-big) !important;
+  overflow: hidden !important;
+}
+
 [class*='nowPlayingColumn_'] {
   background-color: var(--bubble-color) !important;
   border-radius: var(--bubble-radius-big) !important;

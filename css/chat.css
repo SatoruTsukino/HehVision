@@ -169,13 +169,19 @@
   display: none;
 }
 
-/* Message border */
-[class*='markup_']:not([class*=slateTextArea_]) {
-  padding: 4px 0.5vh !important;
+/* Message bubble (all messages, works without BDFDB) */
+[class*='message_'] [class*='markup_']:not([class*=slateTextArea_]) {
+  margin-left: 0 !important;
+  margin-top: 4px !important;
+  margin-bottom: 4px !important;
+  padding: 4px 10px !important;
   border-radius: var(--bubble-radius-small);
+  background-color: var(--message-other-color) !important;
   white-space: pre-wrap !important;
   box-sizing: border-box !important;
   width: fit-content !important;
+  max-width: var(--message-max-width) !important;
+  word-wrap: break-word;
 }
 
 /* Self messages (right-aligned) */
@@ -297,8 +303,7 @@
   background: linear-gradient(to right, var(--bubble-color), var(--message-hover-color) 5% 95%, var(--bubble-color));
 }
 
-/* Transparent inner message & chatbar */
-[class*=messageContent_],
+/* Transparent inner embeds & chatbar */
 [class*='embedFull_'],
 [class*='scrollableContainer_'] {
   background-color: transparent !important;
