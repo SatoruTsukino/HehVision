@@ -29,8 +29,12 @@
 }
 
 /* Extra bottom clearance when Voice/Activity panel is active */
-[class*='appMount_']:has([class*='panels_'] > :nth-child(2)) [class*='guilds_'] {
-  margin-bottom: 170px !important;
+[class*='appMount_']:has([class*='panels_'] [class*='connection_']),
+[class*='appMount_']:has([class*='panels_'] [class*='voiceButtons']),
+[class*='appMount_']:has([class*='panels_'] [class*='rtcConnectionStatus_']) {
+  & [class*='guilds_'] {
+    margin-bottom: 175px !important;
+  }
 }
 
 /* Folder background */

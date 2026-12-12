@@ -33,7 +33,6 @@
 [class*='panels_'] > [class*='container_'],
 [class*='panels_'] > [class*='wrapper_'] {
   background: transparent !important;
-  padding-inline: 8px;
 }
 
 /* Fly-in voice/control buttons */
