@@ -23,7 +23,6 @@
   border-radius: var(--bubble-radius-big);
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   margin: 10px 15px 15px 15px;
 }
 
@@ -31,9 +30,11 @@
 [class*='newMessagesBar_'],
 [class*=barButtonMain_],
 [class*=barButtonBase_],
-[class*='unread_'] {
-  background-color: var(--url-color, var(--main-color));
-  backdrop-filter: brightness(80%);
+[class*='unreadPill_'],
+[class*='bar_'][class*='unread'] {
+  background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  color: var(--url-color, #b49cff);
   border-radius: var(--bubble-radius-big);
 }
 
@@ -69,7 +70,6 @@
   background-color: var(--chatbar-color) !important;
   border-radius: var(--bubble-radius-big) !important;
   border: var(--bubble-border) !important;
-  backdrop-filter: blur(8px);
 }
 
 [class*='scrollableContainer_'] {
@@ -97,7 +97,6 @@
 [class*='base_'] [class*='title_'][class*='themed_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   position: relative !important;
   margin: 10px 15px 0 15px !important;

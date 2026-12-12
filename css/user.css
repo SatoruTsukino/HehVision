@@ -21,7 +21,6 @@
 [class*='panels_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border) !important;
-  backdrop-filter: blur(8px);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

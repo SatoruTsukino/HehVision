@@ -25,7 +25,6 @@
 [class*='peopleColumn_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   margin: 10px 10px 15px 15px !important;
 }
@@ -70,7 +69,6 @@
 [class*='nowPlayingColumn_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   margin: 10px 10px 15px 0 !important;
 }
@@ -82,7 +80,6 @@
 [class*='privateChannels_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   overflow: hidden;
   margin: 10px 0 10px 5px !important;

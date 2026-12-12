@@ -26,7 +26,6 @@
   margin: 10px 0 78px 5px !important;
   height: auto !important;
   overflow: hidden;
-  backdrop-filter: blur(8px) !important;
 }
 
 /* Folder background */
@@ -56,7 +55,6 @@
   border-radius: var(--bubble-radius-big);
   background-color: var(--bubble-color);
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   margin-top: 10px;
   margin-left: 5px;
 }
@@ -70,7 +68,6 @@
 [class*='membersWrap_'] [class*='members_'] {
   background-color: var(--bubble-color) !important;
   border: var(--bubble-border);
-  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big);
   margin: 10px 10px 15px 0;
 }
