@@ -24,8 +24,29 @@
 
 [class*='peopleColumn_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   margin: 10px 10px 15px 15px !important;
+}
+
+/* FRIENDS GRID (Native CSS — remove block if undesired) */
+[class*='peopleList_'] [class*='peopleListItem_'] {
+  display: inline-flex !important;
+  width: calc(50% - 16px) !important;
+  height: auto !important;
+  margin: 6px 8px !important;
+  padding: 12px !important;
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  border: var(--bubble-border) !important;
+  border-radius: var(--bubble-radius-small) !important;
+  vertical-align: top;
+  box-sizing: border-box;
+  transition: background-color 0.15s ease;
+}
+
+[class*='peopleList_'] [class*='peopleListItem_']:hover {
+  background-color: rgba(255, 255, 255, 0.09) !important;
 }
 
 .theme-dark [class*='outer_'] {
@@ -52,6 +73,8 @@
 
 [class*='nowPlayingColumn_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   margin: 10px 10px 15px 0 !important;
 }
@@ -62,6 +85,8 @@
 
 [class*='privateChannels_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   overflow: hidden;
   margin: 10px 0 10px 5px !important;

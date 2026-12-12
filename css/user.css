@@ -20,12 +20,14 @@
 /* USER PANEL */
 [class*='panels_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border) !important;
+  backdrop-filter: blur(8px);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
   border-radius: var(--bubble-radius-small) !important;
   overflow: hidden;
-  margin: 6px 0 10px 5px !important;
+  margin: 6px 5px 10px 5px !important;
 }
 
 [class*='panels_'] > [class*='container_'] {

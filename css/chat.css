@@ -22,6 +22,8 @@
 [class*='peopleColumn_'] {
   border-radius: var(--bubble-radius-big);
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   margin: 10px 15px 15px 15px;
 }
 
@@ -63,9 +65,15 @@
 }
 
 /* Chat bar */
-[class*='channelTextArea_'],
+[class*='channelTextArea_'] {
+  background-color: var(--chatbar-color) !important;
+  border-radius: var(--bubble-radius-big) !important;
+  border: var(--bubble-border) !important;
+  backdrop-filter: blur(8px);
+}
+
 [class*='scrollableContainer_'] {
-  background-color: var(--chatbar-color);
+  background-color: transparent !important;
 }
 
 [class*='channelTextArea_'] [class*=placeholder_] {
@@ -88,6 +96,8 @@
 [class*='base_'] > [class*='container_'][class*='themed_'],
 [class*='base_'] [class*='title_'][class*='themed_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big) !important;
   position: relative !important;
   margin: 10px 15px 0 15px !important;
@@ -122,35 +132,71 @@
 }
 
 /* Header buttons */
-[class*='icon_'] {
-  color: var(--bubble-color);
-  filter: invert(20%);
+[class*='toolbar_'] [class*='icon_'] {
+  color: rgba(255, 255, 255, 0.85);
 }
 
 [class*='container_'] [class*=children_] [class*='icon_'] {
-  color: rgba(255, 255, 255, 0.672);
+  color: rgba(255, 255, 255, 0.8);
 }
 
-/* Show search only on hover */
-[class*=search_]:not([class*=open_]) [class*='searchBar_'] {
-  width: 27px;
-  transition: 0.25s;
-  background-color: transparent;
+/* Collapsible Search -> Magnifying Glass SVG */
+[class*=search_]:not([class*=open_]):not(:focus-within) [class*='searchBar_'] {
+  width: 32px !important;
+  min-width: 32px !important;
+  height: 32px;
+  padding: 0 !important;
+  border-radius: 999px !important;
+  border-color: transparent !important;
+  background-color: transparent !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
 }
 
-[class*=search_]:not([class*=open_]):hover [class*='searchBar_'] {
-  width: 140px;
-  transition: 0.25s;
+[class*=search_]:not([class*=open_]):not(:focus-within) [class*='searchBar_'] [class*='DraftEditor-root'],
+[class*=search_]:not([class*=open_]):not(:focus-within) [class*='searchBar_'] input {
+  width: 0 !important;
+  padding: 0 !important;
+  opacity: 0;
+  pointer-events: none;
 }
 
-[class*=search_]:not([class*=open_]) [class*=iconContainer_] {
-  transform: scale(1.2);
-  transition: 0.25s;
+[class*=search_]:not([class*=open_]):not(:focus-within) [class*=iconContainer_] {
+  margin: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: rgba(255, 255, 255, 0.85);
+  transform: scale(1.15);
+  transition: transform 0.2s ease, color 0.2s ease;
 }
 
-[class*=search_]:not([class*=open_]):hover [class*=iconContainer_] {
+[class*=search_]:not([class*=open_]):not(:focus-within):hover [class*='searchBar_'],
+[class*=search_][class*=open_] [class*='searchBar_'],
+[class*=search_]:focus-within [class*='searchBar_'] {
+  width: 200px !important;
+  padding: 0 10px !important;
+  border-radius: var(--bubble-radius-big) !important;
+  background-color: rgba(0, 0, 0, 0.35) !important;
+  border: var(--bubble-border) !important;
+  transition: width 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease;
+}
+
+[class*=search_]:not([class*=open_]):not(:focus-within):hover [class*='searchBar_'] [class*='DraftEditor-root'],
+[class*=search_]:not([class*=open_]):not(:focus-within):hover [class*='searchBar_'] input,
+[class*=search_][class*=open_] [class*='searchBar_'] input,
+[class*=search_]:focus-within [class*='searchBar_'] input {
+  width: 100% !important;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+[class*=search_]:not([class*=open_]):not(:focus-within):hover [class*=iconContainer_] {
   transform: scale(1);
-  transition: 0.25s;
 }
 
 /* Username pills */
@@ -161,7 +207,12 @@
 [class*='message_'] [class*=header_] {
   border-radius: var(--bubble-radius-big);
   background-color: var(--chat-username-pill-color-other);
-  padding: 3px;
+  border: var(--bubble-border);
+  padding: 2px 10px !important;
+  width: fit-content !important;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   margin-right: 7.5px !important;
 }
 
@@ -174,9 +225,10 @@
   margin-left: 0 !important;
   margin-top: 4px !important;
   margin-bottom: 4px !important;
-  padding: 4px 10px !important;
+  padding: 6px 12px !important;
   border-radius: var(--bubble-radius-small);
   background-color: var(--message-other-color) !important;
+  border: var(--bubble-border);
   white-space: pre-wrap !important;
   box-sizing: border-box !important;
   width: fit-content !important;
@@ -343,6 +395,8 @@
 [class*='membersGroup_'],
 [class*='privateChannels_'] [class*='privateChannelsHeaderContainer_'] {
   color: var(--headers-base-color) !important;
+  white-space: nowrap;
+  gap: 6px;
 }
 [class*=name_][class*=container_]::before,
 [class*='side_'] [class*=header_]::before,

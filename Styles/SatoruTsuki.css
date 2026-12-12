@@ -26,8 +26,7 @@
 @import url("https://raw.githack.com/Controlfreak707/Channel-Icons/main/channelicons.theme.css"); /* make chat icons cool, remove uotes to enable */
 @import url("https://discord-custom-covers.github.io/usrbg/snippets/userPopouts.css"); /* USRBG POPOUTS */
 
-/* fonts */
-@import url('https://fonts.googleapis.com/css2?family=Oxygen&display=swap');
+/* fonts (keep Discord native defaults) */
 
 /**
 * Hewowo :3
@@ -146,9 +145,7 @@
   --streaming-color: #593695;
   --offline-color: #808080;
 
-  /* text */
-  --main-font: Oxygen;
-  --code-font: Consolas;
+  /* text (keep Discord native fonts) */
   --text-normal: rgba(255, 255, 255, .75);
   --watermark-override:  "Goodnight, Satoru";
 
@@ -363,10 +360,7 @@
   background-color: rgba(0,0,0,.35) !important;
 }
 
-/* code font */
-code {
-    font-family: Monospace !important;
-}
+/* code font (keep Discord native defaults) */
 
 
 

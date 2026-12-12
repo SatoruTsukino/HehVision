@@ -42,7 +42,11 @@
   --user-modal-attachment: var(--background-attachment);
   --user-modal-filter: var(--background-filter);
 
-  --bubble-color: rgba(39, 18, 73, 0.335);
+  --bubble-color: rgba(20, 12, 58, 0.62);
+  --bubble-border: 1px solid rgba(255, 255, 255, 0.08);
+  --message-personal-color: rgba(74, 48, 138, 0.68);
+  --message-other-color: rgba(26, 16, 72, 0.68);
+  --chatbar-color: rgba(20, 12, 58, 0.62);
   --headers-base-color: rgb(255, 255, 255);
   --bubble-radius-big: 20px;
   --bubble-radius-small: 10px;

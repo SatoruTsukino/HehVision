@@ -21,10 +21,12 @@
 [class*='appMount_'] [class*='guilds_'],
 [class*=wrapper_][class*=guilds] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
   border-radius: var(--bubble-radius-big) !important;
-  margin: 10px 0 10px 5px !important;
+  margin: 10px 0 78px 5px !important;
+  height: auto !important;
   overflow: hidden;
-  backdrop-filter: brightness(100%) !important;
+  backdrop-filter: blur(8px) !important;
 }
 
 /* Folder background */
@@ -53,6 +55,8 @@
 [class*='sidebar_'] > nav[class*=container_] {
   border-radius: var(--bubble-radius-big);
   background-color: var(--bubble-color);
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   margin-top: 10px;
   margin-left: 5px;
 }
@@ -65,6 +69,8 @@
 /* MEMBER LIST */
 [class*='membersWrap_'] [class*='members_'] {
   background-color: var(--bubble-color) !important;
+  border: var(--bubble-border);
+  backdrop-filter: blur(8px);
   border-radius: var(--bubble-radius-big);
   margin: 10px 10px 15px 0;
 }

@@ -135,9 +135,7 @@
   --streaming-color: #593695;
   --offline-color: #808080;
 
-  /* text */
-  --main-font: Architects Daughter;
-  --code-font: Consolas;
+  /* text (keep Discord native fonts) */
   --text-normal: rgba(255, 255, 255, .75);
   --text-muted: rgba(128, 128, 128, 0.281);
   --watermark-override: "Hello, Crenshaw";
