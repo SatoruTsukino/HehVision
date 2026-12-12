@@ -46,31 +46,11 @@
   animation: none;
 }
 
-/* Hide nitro / shop / quests tabs in DMs */
-[class*='privateChannels_'] a[href="/store"],
-[class*='privateChannels_'] a[href="/shop"],
-[class*='privateChannels_'] a[href*="/quest"],
-[class*='privateChannels_'] [class*='channel_']:has(a[href="/store"]),
-[class*='privateChannels_'] [class*='channel_']:has(a[href="/shop"]),
-[class*='privateChannels_'] [class*='channel_']:has(a[href*="/quest"]) {
-  display: none !important;
-}
-
 /* Hide help button */
 [class*='toolbar_'] [aria-label="Help"],
 [class*='iconWrapper_'][aria-label="Help"],
 a[href*="support.discord.com"] {
   display: none !important;
-}
-
-/* Hide edit banner pencil */
-[class*=pencilIcon_] {
-  display: none;
-}
-
-/* Hide 2FA / channel notice */
-[class*='channelNotice_'] {
-  display: none;
 }
 
 /* Remove username hover underline */
