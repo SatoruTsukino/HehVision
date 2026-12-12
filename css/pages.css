@@ -30,33 +30,14 @@
   margin: 10px 10px 15px 15px !important;
 }
 
-/* FRIENDS GRID (Native CSS — remove block if undesired) */
-[class*='peopleList_'] [class*='content_'] {
-  display: grid !important;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
-  gap: 10px !important;
-  padding: 8px 16px !important;
-  align-items: start;
-}
-
-[class*='peopleList_'] [class*='content_'] > :not([class*='peopleListItem_']) {
-  grid-column: 1 / -1;
-}
-
+/* Vanilla+ Friends list row polish */
 [class*='peopleList_'] [class*='peopleListItem_'] {
-  width: 100% !important;
-  height: auto !important;
-  margin: 0 !important;
-  padding: 12px !important;
-  background-color: rgba(255, 255, 255, 0.04) !important;
-  border: var(--bubble-border) !important;
   border-radius: var(--bubble-radius-small) !important;
-  box-sizing: border-box;
   transition: background-color 0.15s ease;
 }
 
 [class*='peopleList_'] [class*='peopleListItem_']:hover {
-  background-color: rgba(255, 255, 255, 0.09) !important;
+  background-color: var(--message-hover-color) !important;
 }
 
 .theme-dark [class*='outer_'] {
@@ -68,15 +49,16 @@
 }
 
 /* DM right-side user profile panel (prevent corner clipping) */
-[class*='profilePanel_'],
-[class*='user-profile-sidebar'],
-[class*='userProfileOuter_'] {
+[class*='profilePanel_'] {
   border-radius: var(--bubble-radius-big) !important;
   overflow: hidden !important;
   margin: 10px 10px 15px 0 !important;
 }
 
-[class*='userProfileInner_'] {
+[class*='profilePanel_'] [class*='user-profile-sidebar'],
+[class*='profilePanel_'] [class*='userProfileOuter_'],
+[class*='profilePanel_'] [class*='userProfileInner_'] {
+  margin: 0 !important;
   border-radius: var(--bubble-radius-big) !important;
   overflow: hidden !important;
 }

@@ -350,14 +350,20 @@
 }
 
 /* Soft rounded hover highlight */
-[class*='messageListItem_'] {
+[class*='messageListItem_'],
+[class*='messageListItem_'] > [class*='message_'] {
   border-radius: var(--bubble-radius-big) !important;
-  margin-inline: 8px;
+  overflow: hidden;
   transition: background 0.15s ease;
+}
+
+[class*='messageListItem_'] {
+  margin-inline: 8px;
 }
 
 [class*='messageListItem_'].selected,
 [class*='messageListItem_']:hover:not([class*='ephemeral_']),
+[class*='messageListItem_']:hover:not([class*='ephemeral_']) > [class*='message_'],
 .mouse-mode.full-motion [class*='messageListItem_']:hover:not([class*='ephemeral_']) {
   background: var(--message-hover-color) !important;
   border-radius: var(--bubble-radius-big) !important;
