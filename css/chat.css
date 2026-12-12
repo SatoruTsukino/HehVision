@@ -220,8 +220,8 @@
   display: none;
 }
 
-/* Message bubble (all messages, works without BDFDB) */
-[class*='message_'] [class*='markup_']:not([class*=slateTextArea_]) {
+/* Message bubble (all messages, works without BDFDB; exclude reply preview) */
+[class*='message_'] [class*='markup_']:not([class*=slateTextArea_]):not([class*='repliedTextContent_']) {
   margin-left: 0 !important;
   margin-top: 4px !important;
   margin-bottom: 4px !important;
@@ -234,6 +234,13 @@
   width: fit-content !important;
   max-width: var(--message-max-width) !important;
   word-wrap: break-word;
+}
+
+[class*='repliedTextContent_'] {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
 }
 
 /* Self messages (right-aligned) */

@@ -1,20 +1,20 @@
 :root {
-  /* HehVision Bubble Tokens */
-  --bubble-color: rgba(20, 12, 58, 0.62);
-  --bubble-border: 1px solid rgba(255, 255, 255, 0.08);
+  /* HehVision Midnight Neon Palette */
+  --bubble-color: rgba(13, 10, 28, 0.76);
+  --bubble-border: 1px solid rgba(167, 139, 250, 0.14);
   --bubble-radius-big: 20px;
   --bubble-radius-small: 10px;
-  --headers-base-color: rgb(255, 255, 255);
+  --headers-base-color: rgba(235, 228, 255, 0.9);
 
   /* Message Bubbles */
-  --message-personal-color: rgba(74, 48, 138, 0.68);
-  --message-other-color: rgba(26, 16, 72, 0.68);
-  --message-mentioned-color: rgba(187, 168, 255, 0.22);
-  --message-hover-color: rgba(169, 155, 212, 0.06);
+  --message-personal-color: rgba(44, 29, 86, 0.78);
+  --message-other-color: rgba(19, 15, 38, 0.8);
+  --message-mentioned-color: rgba(107, 76, 230, 0.16);
+  --message-hover-color: rgba(180, 156, 255, 0.06);
   --message-max-width: 75%;
-  --chat-username-pill-color-other: rgba(26, 16, 72, 0.72);
-  --channel-background-selected: rgba(74, 48, 138, 0.65);
-  --chatbar-color: rgba(20, 12, 58, 0.62);
+  --chat-username-pill-color-other: rgba(19, 15, 38, 0.85);
+  --channel-background-selected: rgba(107, 76, 230, 0.28);
+  --chatbar-color: rgba(13, 10, 28, 0.76);
   --sticker-size: 120px;
 
   /* Optional Watermark Override (used by extras/custom-watermark) */
