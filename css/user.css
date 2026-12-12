@@ -27,10 +27,13 @@
   border-radius: var(--bubble-radius-small) !important;
   overflow: hidden;
   margin: 6px 5px 10px 5px !important;
+  box-sizing: border-box;
 }
 
-[class*='panels_'] > [class*='container_'] {
+[class*='panels_'] > [class*='container_'],
+[class*='panels_'] > [class*='wrapper_'] {
   background: transparent !important;
+  padding-inline: 8px;
 }
 
 /* Fly-in voice/control buttons */

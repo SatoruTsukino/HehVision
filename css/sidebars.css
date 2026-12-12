@@ -28,6 +28,11 @@
   overflow: hidden;
 }
 
+/* Extra bottom clearance when Voice/Activity panel is active */
+[class*='appMount_']:has([class*='panels_'] > :nth-child(2)) [class*='guilds_'] {
+  margin-bottom: 170px !important;
+}
+
 /* Folder background */
 [class*='appMount_'] [class*='guilds_'] [class*=expandedFolderBackground_] {
   background-color: var(--bubble-color);
