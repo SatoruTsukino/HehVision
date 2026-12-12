@@ -8,7 +8,10 @@
  */
 
 /* IMPORT CSS */
-@import url("https://crenshaw1312.github.io/CrenVision/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+@import url("../base.css");
 @import url("https://discordstyles.github.io/RadialStatus/dist/RadialStatus.css");
 @import url("https://raw.githack.com/Controlfreak707/Channel-Icons/main/channelicons.theme.css");
 @import url("https://discord-custom-covers.github.io/usrbg/snippets/userPopouts.css");
@@ -185,16 +188,16 @@
 	--background-floating: rgba(0, 0, 0, 0);
 }
 
-.userPopout-2j1gM4 {
+.user-profile-popout {
 	--USRBG-banner-height: 120px !important;
 }
 /* YOUR CODE */
-.item-2LIpTv {
+[class*='item_'] {
 	background-color: #7289da;
 }
 
 /* Remove un-needed options */
-.wrapper-NhbLHG .content-1gYQeQ .actionIcon-2sw4Sl,
+[class*='wrapper_'] [class*='content_'] [class*='actionIcon_'],
 [id="user-context-user-profile"],
 [id="user-context-mention"],
 [id="user-context-call"],
@@ -202,7 +205,7 @@
 [id="user-context-block"],
 [id="user-context-remove-friend"],
 [aria-label="Open sticker picker"],
-.setIdentityLink-hOFsMl,
+[class*='setIdentityLink_'],
 [id="message-notebook"],
 [id="message-copyrawmessage-copy-message"],
 [id="message-add-reaction"],

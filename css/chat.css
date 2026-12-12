@@ -1,0 +1,399 @@
+@keyframes cv-channel-select {
+  from {
+    right: 100%;
+  }
+  to {
+    right: 0;
+  }
+}
+@keyframes cv-card-loading {
+  0% {
+    opacity: 0.66;
+  }
+  50% {
+    opacity: 0.33;
+  }
+  100% {
+    opacity: 0.66;
+  }
+}
+/* CHAT BACKGROUND */
+.chatContent_z_gUBg,
+.peopleColumn_zrUwGA {
+  border-radius: var(--bubble-radius-big);
+  background-color: var(--bubble-color) !important;
+  margin: 10px 15px 15px 15px;
+}
+
+/* Message jump & unreads */
+.newMessagesBar_j9Vvzj,
+[class*=barButtonMain_],
+[class*=barButtonBase_],
+.unread_TNyK-N {
+  background-color: var(--url-color, var(--main-color));
+  backdrop-filter: brightness(80%);
+  border-radius: var(--bubble-radius-big);
+}
+
+/* Autocomplete chatbar */
+.autocomplete_CAMiwx .autocompleteInner_CAMiwx {
+  background-color: var(--bubble-color);
+  border-radius: var(--bubble-radius-big);
+  backdrop-filter: brightness(50%);
+}
+
+.autocomplete_CAMiwx [class*=selected] {
+  background-color: var(--bubble-color) !important;
+  border-radius: var(--bubble-radius-small);
+  margin-inline: 10px;
+}
+
+/* Hide textbox when missing send permission */
+.channelTextAreaDisabled_2x8-Qn > div {
+  display: none;
+}
+
+/* Jump to present bar */
+.jumpToPresentBar_j9Vvzj,
+.jumpToPresentBar_j9Vvzj:hover,
+[class*=barBase_] {
+  background: var(--bubble-color);
+  border-radius: var(--bubble-radius-small);
+  margin-bottom: 3px;
+}
+
+/* Chat bar */
+.channelTextArea_2x8-Qn,
+.scrollableContainer_2x8-Qn {
+  background-color: var(--chatbar-color);
+}
+
+.channelTextArea_2x8-Qn [class*=placeholder_] {
+  display: none;
+}
+
+/* Start of chat greeting */
+[class*=container_][class*=emptyChannel] {
+  background-color: var(--bubble-color);
+  border-radius: var(--bubble-radius-big);
+  padding: 3%;
+}
+
+/* CHANNEL HEADER */
+.appMount_gEkNtR .sidebar_pog62O {
+  background: none;
+}
+
+.title_z_gUBg,
+.base_pog62O .container_ybUK7Z {
+  background-color: var(--bubble-color) !important;
+  border-radius: var(--bubble-radius-big);
+  position: relative !important;
+  margin-left: 15px !important;
+  margin-top: 10px;
+  left: 0 !important;
+  width: calc(100% - 27px);
+}
+
+.searchBar__97492 {
+  border-radius: 15px !important;
+}
+
+.iconWrapper_ybUK7Z,
+.clickable_ybUK7Z {
+  background-color: transparent;
+}
+
+/* Inbox */
+[class*=recentMentionsPopout_],
+[class*=container_][class*=inbox] {
+  background-color: var(--bubble-color);
+  backdrop-filter: brightness(50%);
+}
+
+/* Pins */
+.layerContainer_VVADeK [class*=messagesPopout_] {
+  background-color: var(--bubble-color);
+  backdrop-filter: brightness(30%);
+}
+.layerContainer_VVADeK [class*=messagesPopout_] [class*=avatar_],
+.layerContainer_VVADeK [class*=messagesPopout_] [class*=header_] {
+  display: none;
+}
+
+/* Header buttons */
+.icon_ybUK7Z {
+  color: var(--bubble-color);
+  filter: invert(20%);
+}
+
+.container_ybUK7Z [class*=children_] .icon_ybUK7Z {
+  color: rgba(255, 255, 255, 0.672);
+}
+
+/* Show search only on hover */
+[class*=search_]:not([class*=open_]) .searchBar__97492 {
+  width: 27px;
+  transition: 0.25s;
+  background-color: transparent;
+}
+
+[class*=search_]:not([class*=open_]):hover .searchBar__97492 {
+  width: 140px;
+  transition: 0.25s;
+}
+
+[class*=search_]:not([class*=open_]) [class*=iconContainer_] {
+  transform: scale(1.2);
+  transition: 0.25s;
+}
+
+[class*=search_]:not([class*=open_]):hover [class*=iconContainer_] {
+  transform: scale(1);
+  transition: 0.25s;
+}
+
+/* Username pills */
+[data-is-author-self=false] [class*=header_] {
+  background-color: var(--chat-username-pill-color-other);
+}
+
+.message_SY_P2T [class*=header_] {
+  border-radius: var(--bubble-radius-big);
+  background-color: var(--chat-username-pill-color-other);
+  padding: 3px;
+  margin-right: 7.5px !important;
+}
+
+[data-is-author-self=true] [class*=header_] {
+  display: none;
+}
+
+/* Message border */
+.markup_ku1OHH:not([class*=slateTextArea_]) {
+  padding: 4px 0.5vh !important;
+  border-radius: var(--bubble-radius-small);
+  white-space: pre-wrap !important;
+  box-sizing: border-box !important;
+  width: fit-content !important;
+}
+
+/* Self messages (right-aligned) */
+[data-is-author-self=true][class*=message_], [data-is-author-self=true].messageListItem_SY_P2T {
+  padding-right: 10px !important;
+}
+[data-is-author-self=true] [class*=headerText_] {
+  display: inline;
+}
+[data-is-author-self=true] [class*=contents_] {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap-reverse;
+  margin-right: 10px;
+}
+[data-is-author-self=true] .reactions_MmKct8 {
+  display: flex;
+  flex-direction: row;
+  margin-left: 100% !important;
+  flex-wrap: wrap-reverse !important;
+}
+[data-is-author-self=true] .markup_ku1OHH {
+  background-color: var(--message-personal-color) !important;
+  width: fit-content;
+  max-width: var(--message-max-width) !important;
+  text-overflow: clip !important;
+  display: inline-block;
+}
+[data-is-author-self=true] .repliedMessage_2i8Bfm {
+  flex-direction: row-reverse;
+  margin-right: 40px;
+  margin-bottom: 2px;
+}
+[data-is-author-self=true] [class*=container_][class*=media] {
+  display: flex;
+  flex-direction: row-reverse !important;
+  flex-wrap: wrap;
+}
+
+/* Other users messages */
+[data-is-author-self=false] .markup_ku1OHH {
+  margin: 5px 0 !important;
+  background-color: var(--message-other-color) !important;
+  width: fit-content;
+  max-width: var(--message-max-width) !important;
+  word-wrap: break-word;
+  display: inline-table;
+}
+[data-is-author-self=false] .replyBadge_2i8Bfm {
+  transform: scaleX(-1);
+}
+[data-is-author-self=false] [class*=contents_] {
+  flex-direction: row;
+  max-width: 100% !important;
+}
+
+/* Reply spine & icon cleanup */
+.repliedMessage_2i8Bfm:before,
+.repliedMessage_2i8Bfm [class*=repliedTextContentIcon_],
+.repliedMessageClickableSpine_2i8Bfm[class*=systemMessageSpine_] {
+  display: none;
+}
+
+/* Ephemeral / Clyde */
+.ephemeral_SY_P2T {
+  background-color: var(--message-other-color) !important;
+  backdrop-filter: brightness(30%);
+  border-radius: var(--bubble-radius-small) !important;
+}
+
+/* Mentioned */
+.mentioned_SY_P2T {
+  background-color: var(--message-mentioned-color);
+  border-radius: var(--bubble-radius-big);
+}
+
+.mentioned_SY_P2T::before,
+.ephemeral_SY_P2T::before {
+  background-color: var(--url-color, var(--main-color));
+  margin-block: var(--bubble-radius-small);
+}
+
+/* Editing container */
+[class*=slateTextArea_] {
+  position: relative !important;
+  height: fit-content;
+  border-radius: var(--bubble-radius-small);
+}
+
+/* Invite box & embeds */
+.theme-dark [class*=wrapper_][class*=invite] {
+  border-radius: var(--bubble-radius-small);
+  background-color: var(--bubble-color) !important;
+}
+
+.embedVertical_mVuBLJ {
+  background-color: var(--message-other-color) !important;
+}
+
+.theme-dark [class*=wrapperAudio_] {
+  background-color: var(--message-other-color);
+  border-radius: var(--bubble-radius-small);
+}
+
+/* Stickers */
+[class*=assetWrapper_] {
+  height: var(--sticker-size) !important;
+  width: var(--sticker-size) !important;
+}
+
+/* Spotify embed */
+[class*=embedSpotify_] {
+  border-radius: var(--bubble-radius-small) !important;
+}
+
+/* Hover gradient */
+.messageListItem_SY_P2T.selected,
+.mouse-mode.full-motion .messageListItem_SY_P2T:hover:not(.ephemeral_SY_P2T) {
+  background: linear-gradient(to right, var(--bubble-color), var(--message-hover-color) 5% 95%, var(--bubble-color));
+}
+
+/* Transparent inner message & chatbar */
+[class*=messageContent_],
+.embedFull_XyW1ZT,
+.scrollableContainer_2x8-Qn {
+  background-color: transparent !important;
+}
+
+.channelTextArea_2x8-Qn:focus-within {
+  box-shadow: none !important;
+}
+
+/* Reactions */
+.reaction_MmKct8 {
+  border-color: var(--url-color, var(--main-color));
+  border-radius: var(--bubble-radius-big);
+}
+.reaction_MmKct8:not(.reactionMe_MmKct8) {
+  background-color: var(--message-other-color) !important;
+}
+.reaction_MmKct8.reactionMe_MmKct8 {
+  background-color: var(--message-personal-color) !important;
+}
+.reaction_MmKct8.reactionMe_MmKct8 > div > div > div {
+  color: #fff !important;
+}
+
+/* Embed title link */
+.embedFull_XyW1ZT [class*=embedTitleLink_] {
+  color: var(--url-color, var(--main-color)) !important;
+}
+
+/* CATEGORY, MEMBER, SETTINGS & DM HEADERS */
+.membersGroup_86es0b::after {
+  color: var(--headers-base-color) !important;
+}
+
+[class*=name_][class*=container_],
+.side_6zZYhF [class*=header_],
+.membersGroup_86es0b,
+.privateChannels_u88IQl .privateChannelsHeaderContainer_Bce46W {
+  color: var(--headers-base-color) !important;
+}
+[class*=name_][class*=container_]::before,
+.side_6zZYhF [class*=header_]::before,
+.membersGroup_86es0b::before,
+.privateChannels_u88IQl .privateChannelsHeaderContainer_Bce46W::before {
+  background: linear-gradient(to left, var(--headers-base-color) 50%, transparent) !important;
+}
+[class*=name_][class*=container_]::after,
+.side_6zZYhF [class*=header_]::after,
+.membersGroup_86es0b::after,
+.privateChannels_u88IQl .privateChannelsHeaderContainer_Bce46W::after {
+  background: linear-gradient(to right, var(--headers-base-color) 50%, transparent) !important;
+}
+
+[class*=addButtonIcon_] {
+  color: var(--headers-base-color);
+}
+
+.title_z_gUBg [class*=topic_] {
+  color: var(--text-normal);
+}
+
+/* Mention / channel highlight */
+[class*=topic_] [class*=wrapper_],
+.markup_ku1OHH [class*=wrapper_] {
+  background-color: var(--bubble-color) !important;
+  color: var(--channel-selected, #fff) !important;
+}
+
+/* SEARCH */
+.appMount_gEkNtR [class*=searchAnswer_] {
+  border-radius: 0 25px 25px 0;
+  padding-right: 6px;
+  margin-left: -7px;
+}
+
+.appMount_gEkNtR [class*=searchFilter_] {
+  border-radius: 25px;
+  padding-inline: 6px;
+}
+
+.content_pog62O [class*=searchResultsWrap_] {
+  border-radius: var(--bubble-radius-big);
+  margin: 10px 15px 15px 0;
+  background-color: var(--bubble-color);
+}
+
+[class*=searchResultsWrap_] .searchResult_N3Anbl {
+  background-color: transparent !important;
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+}
+
+[class*=tab_][class*=search] {
+  background-color: transparent;
+}
+[class*=tab_][class*=search] [class*=selected_]::after {
+  background-color: var(--bubble-color) !important;
+}

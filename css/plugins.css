@@ -2,27 +2,35 @@
 .channelTabs-tabContainer {
   min-height: calc(var(--channelTabs-tabHeight) + 14px) !important;
   position: relative;
+  border-top-right-radius: var(--bubble-radius-big);
+  border-top-left-radius: var(--bubble-radius-big);
 }
 
 .channelTabs-fav {
   background-color: var(--channelTabs-favColor) !important;
   border-radius: 15px !important;
 }
+
 .channelTabs-tab {
-  border-radius: 20px !important;
+  border-radius: var(--bubble-radius-big) !important;
 }
 .channelTabs-tab:not(.channelTabs-selected) {
   background-color: var(--bubble-color) !important;
 }
-.channelTabs-favContainer, .channelTabs-tabContainer {
+.channelTabs-tab:not(.channelTabs-selected):hover {
+  background-color: var(--channelTabs-selectedColor) !important;
+}
+.channelTabs-tab.channelTabs-selected {
+  background-color: var(--channelTabs-selectedColor) !important;
+}
+
+.channelTabs-favContainer,
+.channelTabs-tabContainer {
   background-color: var(--bubble-color) !important;
   margin-left: 5px;
   margin-right: 10px;
 }
-.channelTabs-tabContainer {
-  border-top-right-radius: 20px;
-  border-top-left-radius: 20px;
-}
+
 .channelTabs-closeTab {
   background-color: var(--danger-color) !important;
   filter: brightness(150%);
@@ -30,12 +38,23 @@
   margin-top: calc(var(--channelTabs-tabHeight) / 2) !important;
   margin-right: 3px;
 }
-.channelTabs-tab.channelTabs-selected {
-  background-color: var(--channelTabs-selectedColor) !important;
-}
-.channelTabs-tab:not(.channelTabs-selected):hover {
-  background-color: var(--channelTabs-selectedColor) !important;
-}
+
 .channelTabs-tabIcon {
   border-radius: var(--channelTabs-iconRadius) !important;
+}
+
+#channelTabs-settingsMenu {
+  display: none;
+}
+
+/* HOLY NOTES */
+.holy-notes-notebook {
+  background-color: var(--bubble-color) !important;
+  backdrop-filter: brightness(30%);
+  border-radius: var(--bubble-radius-big) !important;
+}
+
+/* PRONOUN DB */
+.pronoundb-pronouns {
+  color: var(--muted-text, var(--text-muted)) !important;
 }

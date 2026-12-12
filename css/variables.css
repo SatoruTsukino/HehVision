@@ -1,0 +1,21 @@
+:root {
+  /* HehVision Bubble Tokens */
+  --bubble-color: rgba(17, 8, 61, 0.335);
+  --bubble-radius-big: 20px;
+  --bubble-radius-small: 10px;
+  --headers-base-color: rgb(255, 255, 255);
+
+  /* Message Bubbles */
+  --message-personal-color: var(--bubble-color);
+  --message-other-color: var(--bubble-color);
+  --message-mentioned-color: rgba(187, 168, 255, 0.18);
+  --message-hover-color: rgba(255, 255, 255, 0.08);
+  --message-max-width: 75%;
+  --chat-username-pill-color-other: var(--bubble-color);
+  --channel-background-selected: var(--bubble-color);
+  --chatbar-color: transparent;
+  --sticker-size: 120px;
+
+  /* Optional Watermark Override (used by extras/custom-watermark) */
+  --watermark-override: "HehVision v7";
+}

@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* Keep dev toolbar isolated above Discord layers */
+#hv-dev-toolbar {
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+}

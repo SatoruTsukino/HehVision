@@ -1,0 +1,157 @@
+@keyframes cv-channel-select {
+  from {
+    right: 100%;
+  }
+  to {
+    right: 0;
+  }
+}
+@keyframes cv-card-loading {
+  0% {
+    opacity: 0.66;
+  }
+  50% {
+    opacity: 0.33;
+  }
+  100% {
+    opacity: 0.66;
+  }
+}
+/* USER PANEL */
+.panels_pog62O {
+  background-color: var(--bubble-color);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: var(--bubble-radius-small);
+  margin: 10px 0 15px 5px;
+}
+
+/* Fly-in voice/control buttons */
+[class*=container_][class*=panels] [class*=buttons_],
+.panels_pog62O [class*=container_]:nth-last-child(1) [class*=buttons_] {
+  width: 0;
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.panels_pog62O [class*=container_]:nth-last-child(1):hover [class*=buttons_] {
+  width: auto;
+  opacity: 1;
+  pointer-events: all;
+}
+
+/* Status picker */
+.appMount_gEkNtR #status-picker {
+  margin-bottom: 15%;
+  max-width: var(--channels-width);
+  backdrop-filter: brightness(90%);
+}
+.appMount_gEkNtR #status-picker [class*=scroller_] {
+  margin-left: -10px;
+}
+.appMount_gEkNtR #status-picker #status-picker-custom-status {
+  width: calc(var(--channels-width) - 6px);
+  background-color: transparent;
+  margin-left: -20px;
+}
+
+/* USER POPOUT */
+.user-profile-popout [class*=headerTop_],
+.user-profile-popout [class*=roles_],
+.user-profile-popout [class*=customStatus_] {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+.user-profile-popout [class*=avatarWrapper_] {
+  position: absolute;
+  left: 35%;
+}
+.user-profile-popout [class*=textarea_],
+.user-profile-popout [class*=bodyTitle_] {
+  text-align: center;
+}
+.user-profile-popout {
+  /* Bubble sections */
+}
+.user-profile-popout [class*=roles_],
+.user-profile-popout [class*=activity_] > div:not([class*=buttonsWrapper_]),
+.user-profile-popout [class*=section_] [class*=markup_] {
+  background-color: var(--bubble-color) !important;
+  backdrop-filter: brightness(150%);
+  border-radius: var(--bubble-radius-small);
+  margin: 0 6px 0 0;
+  padding-bottom: 3px;
+  width: auto !important;
+}
+.user-profile-popout [class*=note_] {
+  margin: 0 6px 10px 0 !important;
+}
+.user-profile-popout [class*=avatarHint_],
+.user-profile-popout [class*=divider_] {
+  display: none;
+}
+
+/* Role pills */
+[class*=role_][class*=pill_] {
+  justify-content: center;
+  border-radius: var(--bubble-radius-big) !important;
+}
+
+/* Spotify progress bar rainbow */
+@keyframes hv-rainbow-banner {
+  0% {
+    background-position: 0 82%;
+  }
+  50% {
+    background-position: 100% 19%;
+  }
+  100% {
+    background-position: 0 82%;
+  }
+}
+[class*=barInner_] {
+  background: linear-gradient(124deg, #ff2400, #e81d1d, #e8b71d, #e3e81d, #1de840, #1ddde8, #2b1de8, #dd00f3, #dd00f3);
+  background-size: 1800% 1800%;
+  animation: hv-rainbow-banner 12s ease infinite;
+}
+
+/* USER PROFILE MODAL */
+.theme-dark [class*=userProfileModalOuter_],
+[class*=user-profile-modal] {
+  border-radius: var(--bubble-radius-big);
+  background-color: var(--bubble-color);
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=topSection_],
+[class*=user-profile-modal] [class*=topSection_] {
+  background: none;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=body_],
+[class*=user-profile-modal] [class*=body_] {
+  background-color: transparent !important;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=tabBarContainer_],
+[class*=user-profile-modal] [class*=tabBarContainer_] {
+  border: none;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=listScroller_],
+[class*=user-profile-modal] [class*=listScroller_] {
+  padding-left: 10px;
+  margin-bottom: 15px !important;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=listScroller_] [class*=listRow_],
+[class*=user-profile-modal] [class*=listScroller_] [class*=listRow_] {
+  display: inline-table;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=listScroller_] [class*=listRow_]:hover,
+[class*=user-profile-modal] [class*=listScroller_] [class*=listRow_]:hover {
+  background: transparent !important;
+}
+.theme-dark [class*=userProfileModalOuter_] [class*=listScroller_] [class*=listName_],
+.theme-dark [class*=userProfileModalOuter_] [class*=listScroller_] [class*=listRowContent_],
+[class*=user-profile-modal] [class*=listScroller_] [class*=listName_],
+[class*=user-profile-modal] [class*=listScroller_] [class*=listRowContent_] {
+  display: none;
+}

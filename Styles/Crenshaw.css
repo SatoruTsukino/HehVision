@@ -9,7 +9,10 @@
  */
 
 /* REQUIRED IMPORTS */
-@import url("https://crenshaw1312.github.io/CrenVision/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+@import url("../base.css");
 
 /* FONTS */
 @import url('https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap'); /* Architects Daughter */
@@ -195,13 +198,13 @@
   /* If you could like leave this alone.. */
   --background-floating: rgba(0, 0, 0, 0);
 }
-.userPopout-2j1gM4 {
+.user-profile-popout {
 	--USRBG-banner-height: 120px !important;
 }
 
 /* YOUR CODE */
 
 /* Remove un-needed optins */
-.wrapper-NhbLHG .content-1gYQeQ .actionIcon-2sw4Sl, [id='user-context-user-profile'], [id="user-context-mention"], [id="user-context-call"], [id="user-context-note"], [id="user-context-user-volume"], [id="user-context-block"], [id="user-context-remove-friend"], [aria-label="Open sticker picker"], .setIdentityLink-hOFsMl, [id="message-notebook"], [id="message-copyrawmessage-copy-message"], [id="message-add-reaction"], [id="message-edit"], [id="message-pin"], [id="message-reply"], [id="guild-context-guild-settings"], [id="guild-context-privacy"], [id="guild-context-create-channel"], [id="guild-context-create-category"] {
+[class*='wrapper_'] [class*='content_'] [class*='actionIcon_'], [id='user-context-user-profile'], [id="user-context-mention"], [id="user-context-call"], [id="user-context-note"], [id="user-context-user-volume"], [id="user-context-block"], [id="user-context-remove-friend"], [aria-label="Open sticker picker"], [class*='setIdentityLink_'], [id="message-notebook"], [id="message-copyrawmessage-copy-message"], [id="message-add-reaction"], [id="message-edit"], [id="message-pin"], [id="message-reply"], [id="guild-context-guild-settings"], [id="guild-context-privacy"], [id="guild-context-create-channel"], [id="guild-context-create-category"] {
   display: none;
 }

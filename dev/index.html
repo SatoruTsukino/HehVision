@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en" class="theme-dark mouse-mode full-motion">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HehVision v7 — Live HTML Dev Copy</title>
+  <!-- ClearVision v7 Base + Local Pure CSS Theme -->
+  <link rel="stylesheet" href="https://clearvision.github.io/ClearVision-v7/main.css" />
+  <link rel="stylesheet" href="/base.css" />
+  <!-- Optional Active Preset Override (switched via dev toolbar) -->
+  <link id="hv-preset-link" rel="stylesheet" href="" />
+  <!-- Tailwind Dev Toolbar Styles -->
+  <link rel="stylesheet" href="/dev/dev.css" />
+  <style>
+    :root {
+      --main-color: #6b5ce7;
+      --hover-color: #8477f5;
+      --success-color: #43b581;
+      --danger-color: #982929;
+      --interactive-active: #ff85b3;
+      --url-color: rgb(187, 168, 255);
+      --background-shading-percent: 100%;
+      --background-image: url("/assets/girl-staring-out-window-2.gif");
+      --background-position: center;
+      --background-size: cover;
+      --background-attachment: fixed;
+      --background-filter: saturate(calc(var(--saturation-factor, 1) * 1.15)) brightness(110%);
+    }
+    /* Minimal structural fallback so Discord layout renders even offline */
+    html, body { margin: 0; height: 100%; overflow: hidden; font-family: "gg sans", "Helvetica Neue", Helvetica, Arial, sans-serif; color: var(--normal-text, #dcddde); }
+    #app-mount { height: 100vh; width: 100vw; display: flex; flex-direction: column; background: var(--background-image) center/cover no-repeat fixed; }
+    .app_YRXZu0 { flex: 1; display: flex; overflow: hidden; position: relative; }
+    .bg_Fd0FEH { position: fixed; inset: 0; background: var(--background-shading, rgba(0,0,0,0.45)); backdrop-filter: var(--background-filter); pointer-events: none; z-index: 0; }
+    .layers_QbT-Jy { position: relative; z-index: 1; display: flex; flex: 1; overflow: hidden; }
+    .baseLayer_Fd0FEH { display: flex; flex: 1; overflow: hidden; }
+    .container_pog62O { display: flex; flex: 1; overflow: hidden; }
+    .guilds_pog62O { width: 72px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; padding: 12px 0; gap: 8px; overflow-y: auto; }
+    .base_pog62O { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+    .content_pog62O { flex: 1; display: flex; overflow: hidden; }
+    .sidebar_pog62O { width: 240px; flex-shrink: 0; display: flex; flex-direction: column; overflow: hidden; }
+    .chat_z_gUBg { flex: 1; display: flex; flex-direction: column; overflow: hidden; }
+    .chatContent_z_gUBg { flex: 1; display: flex; flex-direction: column; overflow: hidden; padding: 12px 16px; }
+    .messagesWrapper_8AE1Qq { flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 10px; }
+    .membersWrap_86es0b { width: 240px; flex-shrink: 0; display: flex; }
+    .members_86es0b { flex: 1; padding: 16px 12px; overflow-y: auto; }
+    .guild-icon { width: 48px; height: 48px; border-radius: 50%; background: rgba(255,255,255,0.12); display: grid; place-items: center; font-weight: 700; cursor: pointer; transition: border-radius .2s; }
+    .guild-icon:hover, .guild-icon.active { border-radius: 16px; background: var(--main-color, #5865f2); }
+    .channel-item { padding: 6px 10px; margin: 2px 8px; border-radius: 6px; cursor: pointer; font-size: 14px; display: flex; align-items: center; gap: 6px; color: var(--channel-normal, #949ba4); }
+    .channel-item:hover { background: rgba(255,255,255,0.06); color: #fff; }
+    .avatar_msg { width: 38px; height: 38px; border-radius: 50%; flex-shrink: 0; background: linear-gradient(135deg, #6b5ce7, #ff85b3); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+    .hidden-panel { display: none !important; }
+  </style>
+</head>
+<body>
+  <div id="app-mount" class="appMount_gEkNtR">
+    <div class="bg_Fd0FEH"></div>
+
+    <!-- Windows Titlebar / Watermark Mock -->
+    <div class="typeWindows_c21a01" style="height:24px;display:flex;align-items:center;justify-content:space-between;padding:0 12px;z-index:2;font-size:12px;">
+      <div class="wordmark_c21a01"><span>Discord</span></div>
+      <div style="display:flex;gap:10px;opacity:.7;"><span>—</span><span>□</span><span>×</span></div>
+    </div>
+
+    <div class="app_YRXZu0">
+      <div class="layers_QbT-Jy">
+        <div class="baseLayer_Fd0FEH">
+          <div class="container_pog62O">
+
+            <!-- GUILDS RAIL -->
+            <nav class="guilds_pog62O wrapper_5dqHTG" aria-label="Servers sidebar">
+              <div class="guild-icon active" title="Home">HV</div>
+              <div style="width:32px;height:2px;background:rgba(255,255,255,0.15);border-radius:1px;"></div>
+              <div class="guild-icon" style="position:relative;">
+                CV
+                <span class="pill_e5445c" style="position:absolute;left:-10px;"><span style="display:block;width:4px;height:20px;border-radius:4px;"></span></span>
+              </div>
+              <div class="guild-icon">BD</div>
+              <div class="guild-icon">VC</div>
+              <div class="expandedFolderBackground_48112"></div>
+            </nav>
+
+            <!-- MAIN BASE -->
+            <div class="base_pog62O">
+              <!-- CHANNEL HEADER -->
+              <section class="container_ybUK7Z title_z_gUBg" style="height:48px;display:flex;align-items:center;justify-content:space-between;padding:0 16px;">
+                <div class="children_ybUK7Z" style="display:flex;align-items:center;gap:10px;">
+                  <span class="icon_ybUK7Z" style="font-size:20px;font-weight:700;">#</span>
+                  <span style="font-weight:600;">general</span>
+                  <span class="topic_ybUK7Z" style="font-size:13px;opacity:.8;">HehVision v7 live preview — <span class="wrapper_f61d60">#announcements</span></span>
+                </div>
+                <div class="toolbar_ybUK7Z" style="display:flex;align-items:center;gap:12px;">
+                  <div class="search_97492" style="display:flex;align-items:center;">
+                    <div class="searchBar__97492" style="background:rgba(0,0,0,0.25);padding:4px 8px;display:flex;align-items:center;gap:6px;">
+                      <span class="iconContainer_97492">🔍</span>
+                      <input type="text" placeholder="Search" style="background:transparent;border:none;outline:none;color:#fff;width:100%;font-size:12px;" />
+                    </div>
+                  </div>
+                  <div class="iconWrapper_ybUK7Z clickable_ybUK7Z" aria-label="Pinned Messages" style="cursor:pointer;">📌</div>
+                  <div class="iconWrapper_ybUK7Z clickable_ybUK7Z" aria-label="Help" style="cursor:pointer;">❓</div>
+                </div>
+              </section>
+
+              <div class="content_pog62O">
+                <!-- CHANNEL SIDEBAR + USER PANEL -->
+                <div class="sidebar_pog62O">
+                  <nav class="container_XH4OpX" style="flex:1;display:flex;flex-direction:column;overflow:hidden;">
+                    <header class="header_XH4OpX" style="padding:14px 16px;font-weight:700;border-bottom:1px solid rgba(255,255,255,0.08);">
+                      HehVision Lounge
+                    </header>
+                    <div style="flex:1;overflow-y:auto;padding:8px 0;">
+                      <div class="name_2ea32c container_2ea32c" style="padding:10px 14px 4px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;">Text Channels</div>
+                      <div class="channel-item wrapper_2ea32c modeSelected_TNyK-N" style="color:#fff;"># general</div>
+                      <div class="channel-item wrapper_2ea32c"># theme-dev <span class="unread_TNyK-N" style="margin-left:auto;padding:0 6px;font-size:10px;">3</span></div>
+                      <div class="channel-item wrapper_2ea32c"># screenshots</div>
+                      <div class="name_2ea32c container_2ea32c" style="padding:14px 14px 4px;font-size:11px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;">Voice</div>
+                      <div class="channel-item wrapper_2ea32c">🔊 chill-lofi</div>
+                    </div>
+                  </nav>
+
+                  <!-- USER PANEL -->
+                  <section class="panels_pog62O" style="padding:8px 10px;">
+                    <div class="container_g6VwXp" style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+                      <div style="display:flex;align-items:center;gap:8px;">
+                        <div class="avatar_g6VwXp" style="width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,#6b5ce7,#ff85b3);"></div>
+                        <div>
+                          <div class="title_1hp6hz" style="font-size:13px;font-weight:600;">Satoru</div>
+                          <div class="panelSubtextContainer_g6VwXp" style="font-size:11px;opacity:.75;">Online</div>
+                        </div>
+                      </div>
+                      <div class="buttons_g6VwXp" style="display:flex;gap:6px;">
+                        <button title="Mute" style="background:none;border:none;color:#fff;cursor:pointer;">🎤</button>
+                        <button title="Deafen" style="background:none;border:none;color:#fff;cursor:pointer;">🎧</button>
+                        <button title="Settings" onclick="toggleLayer('settings')" style="background:none;border:none;color:#fff;cursor:pointer;">⚙️</button>
+                      </div>
+                    </div>
+                  </section>
+                </div>
+
+                <!-- CHAT AREA -->
+                <main class="chat_z_gUBg" aria-label="general (channel)">
+                  <!-- New Messages Bar -->
+                  <div class="newMessagesBar_j9Vvzj barBase_j9Vvzj" style="margin:6px 16px 0;padding:4px 12px;font-size:12px;display:flex;justify-content:space-between;">
+                    <span>3 new messages since 10:42 PM</span>
+                    <span>Mark as Read</span>
+                  </div>
+
+                  <div class="chatContent_z_gUBg content_z_gUBg">
+                    <div class="messagesWrapper_8AE1Qq">
+
+                      <!-- Message from Other Author (with Custom Bubble Color ID) -->
+                      <div class="messageListItem_SY_P2T cozyMessage_SY_P2T message_2i8Bfm" data-is-author-self="false" data-author-id="291358180787617806">
+                        <div class="contents_2i8Bfm" style="display:flex;gap:12px;align-items:flex-start;">
+                          <div class="avatar_msg">S</div>
+                          <div>
+                            <h3 class="header_2i8Bfm" style="margin:0;display:inline-flex;align-items:center;gap:6px;font-size:14px;">
+                              <span class="username_2i8Bfm clickable_2i8Bfm" style="color:#d6b4ff;font-weight:600;">Oyasumi, Satoru</span>
+                              <span class="pronoundb-pronouns" style="font-size:11px;">• she/her</span>
+                              <span class="timestamp_2i8Bfm" style="font-size:11px;opacity:.6;">Today at 10:40 PM</span>
+                            </h3>
+                            <div class="markup_ku1OHH messageContent_2i8Bfm">
+                              ClearVision v7 classes + live HTML dev harness is up! No more restarting Discord for every CSS tweak.
+                            </div>
+                            <div class="reactions_MmKct8" style="display:flex;gap:6px;margin-top:4px;">
+                              <div class="reaction_MmKct8 reactionMe_MmKct8" style="padding:2px 8px;border:1px solid;font-size:12px;">
+                                <div><div><div>🔥 4</div></div></div>
+                              </div>
+                              <div class="reaction_MmKct8" style="padding:2px 8px;border:1px solid;font-size:12px;">
+                                <div><div><div>💜 2</div></div></div>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Mentioned Message -->
+                      <div class="messageListItem_SY_P2T cozyMessage_SY_P2T message_2i8Bfm mentioned_SY_P2T" data-is-author-self="false" data-author-id="100000000000000001">
+                        <div class="contents_2i8Bfm" style="display:flex;gap:12px;align-items:flex-start;">
+                          <div class="avatar_msg" style="background:linear-gradient(135deg,#43b581,#2780e6);">C</div>
+                          <div>
+                            <h3 class="header_2i8Bfm" style="margin:0;display:inline-flex;align-items:center;gap:6px;font-size:14px;">
+                              <span class="username_2i8Bfm clickable_2i8Bfm" style="color:#77e5b4;font-weight:600;">Crenshaw</span>
+                              <span class="timestamp_2i8Bfm" style="font-size:11px;opacity:.6;">Today at 10:41 PM</span>
+                            </h3>
+                            <div class="markup_ku1OHH messageContent_2i8Bfm">
+                              @Satoru check out the <span class="wrapper_f61d60">#theme-dev</span> bubble colors and gradient headers!
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Self Message (Right-Aligned) -->
+                      <div class="messageListItem_SY_P2T cozyMessage_SY_P2T message_2i8Bfm" data-is-author-self="true" data-author-id="999999999999999999">
+                        <div class="repliedMessage_2i8Bfm" style="display:flex;align-items:center;gap:6px;font-size:12px;opacity:.8;">
+                          <span class="replyBadge_2i8Bfm">↩</span>
+                          <span>Replying to <strong>Crenshaw</strong>: check out the #theme-dev bubble colors</span>
+                        </div>
+                        <div class="contents_2i8Bfm">
+                          <div class="markup_ku1OHH messageContent_2i8Bfm">
+                            Looks super clean — self messages align right and pick up <code>--message-personal-color</code>.
+                          </div>
+                        </div>
+                      </div>
+
+                      <!-- Ephemeral / Clyde Message -->
+                      <div class="messageListItem_SY_P2T cozyMessage_SY_P2T message_2i8Bfm ephemeral_SY_P2T" data-is-author-self="false">
+                        <div class="contents_2i8Bfm" style="display:flex;gap:12px;align-items:flex-start;">
+                          <div class="avatar_msg" style="background:#5865f2;">🤖</div>
+                          <div>
+                            <h3 class="header_2i8Bfm" style="margin:0;display:inline-flex;align-items:center;gap:6px;font-size:14px;">
+                              <span class="username_2i8Bfm">Clyde</span>
+                              <span style="font-size:10px;background:#5865f2;padding:1px 5px;border-radius:4px;">APP</span>
+                            </h3>
+                            <div class="markup_ku1OHH messageContent_2i8Bfm">
+                              Only you can see this • Live-reload SSE connected.
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+
+                    </div>
+
+                    <!-- Chat Input -->
+                    <form style="margin-top:12px;">
+                      <div class="channelTextArea_2x8-Qn" style="border-radius:var(--bubble-radius-big);border:1px solid rgba(255,255,255,0.12);padding:10px 14px;">
+                        <div class="scrollableContainer_2x8-Qn" style="display:flex;align-items:center;gap:10px;">
+                          <span>➕</span>
+                          <input type="text" placeholder="Message #general" style="flex:1;background:transparent;border:none;outline:none;color:#fff;font-size:14px;" />
+                          <span>🎁</span><span>😊</span>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </main>
+
+                <!-- MEMBER LIST -->
+                <aside class="membersWrap_86es0b">
+                  <div class="members_86es0b">
+                    <div class="membersGroup_86es0b" style="font-size:11px;font-weight:700;text-transform:uppercase;margin-bottom:8px;">Online — 3</div>
+                    <div style="display:flex;flex-direction:column;gap:8px;">
+                      <div onclick="toggleLayer('popout')" style="display:flex;align-items:center;gap:10px;cursor:pointer;">
+                        <div class="avatar_msg" style="width:32px;height:32px;">S</div>
+                        <div>
+                          <div style="font-size:14px;color:#d6b4ff;font-weight:600;">Oyasumi, Satoru</div>
+                          <div style="font-size:11px;opacity:.7;">Listening to Spotify</div>
+                        </div>
+                      </div>
+                      <div onclick="toggleLayer('popout')" style="display:flex;align-items:center;gap:10px;cursor:pointer;">
+                        <div class="avatar_msg" style="width:32px;height:32px;background:linear-gradient(135deg,#43b581,#2780e6);">C</div>
+                        <div>
+                          <div style="font-size:14px;color:#77e5b4;font-weight:600;">Crenshaw</div>
+                          <div style="font-size:11px;opacity:.7;">Editing SCSS</div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </aside>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LAYER CONTAINER: USER POPOUT / MODAL / SETTINGS -->
+      <div class="layerContainer_VVADeK" style="position:fixed;inset:0;pointer-events:none;z-index:20;">
+        <!-- User Popout Mock -->
+        <div id="hv-popout" class="user-profile-popout hidden-panel" style="pointer-events:auto;position:absolute;right:265px;top:90px;width:300px;background:rgba(20,16,42,0.88);border-radius:16px;padding:16px;box-shadow:0 12px 32px rgba(0,0,0,0.5);">
+          <div class="headerTop_popout" style="margin-top:24px;font-weight:700;font-size:16px;">Oyasumi, Satoru</div>
+          <div class="customStatus_popout" style="font-size:12px;opacity:.8;margin-bottom:10px;">✨ Building HehVision v7</div>
+          <div class="roles_popout" style="display:flex;flex-wrap:wrap;gap:6px;padding:8px;margin-bottom:8px;">
+            <span class="role_pill pill_123" style="padding:2px 8px;border:1px solid #d6b4ff;font-size:11px;">Theme Author</span>
+            <span class="role_pill pill_123" style="padding:2px 8px;border:1px solid #43b581;font-size:11px;">Maintainer</span>
+          </div>
+          <div class="activity_popout" style="margin-bottom:8px;">
+            <div style="padding:8px;font-size:12px;">
+              <div style="font-weight:600;">Listening to Spotify</div>
+              <div style="opacity:.8;">Nujabes — Feather</div>
+              <div style="height:4px;border-radius:4px;background:rgba(255,255,255,0.15);margin-top:6px;overflow:hidden;">
+                <div class="barInner_123" style="width:65%;height:100%;"></div>
+              </div>
+            </div>
+          </div>
+          <button onclick="toggleLayer('popout')" style="width:100%;padding:6px;border-radius:8px;background:rgba(255,255,255,0.1);border:none;color:#fff;cursor:pointer;">Close Popout</button>
+        </div>
+
+        <!-- Settings Modal Mock -->
+        <div id="hv-settings" class="standardSidebarView_jnk11m hidden-panel" style="pointer-events:auto;position:fixed;inset:24px 0 0 0;display:flex;background:rgba(0,0,0,0.6);backdrop-filter:blur(8px);padding:24px;gap:24px;">
+          <div class="sidebarRegion_jnk11m" style="width:220px;">
+            <div class="side_b3f026" style="padding:12px;display:flex;flex-direction:column;gap:8px;">
+              <div class="header_b3f026" style="font-size:12px;font-weight:700;text-transform:uppercase;">User Settings</div>
+              <div style="padding:6px 10px;border-radius:6px;background:rgba(255,255,255,0.12);">My Account</div>
+              <div style="padding:6px 10px;border-radius:6px;">Appearance</div>
+              <div style="padding:6px 10px;border-radius:6px;">Themes</div>
+            </div>
+          </div>
+          <div class="contentColumn_jnk11m contentColumnDefault_jnk11m" style="flex:1;padding:24px;position:relative;">
+            <h2 style="margin-top:0;">Appearance &amp; Theme Settings</h2>
+            <p style="opacity:.85;">Previewing settings region &amp; content column bubble styling.</p>
+            <button onclick="toggleLayer('settings')" style="position:absolute;top:16px;right:16px;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,0.3);background:transparent;color:#fff;cursor:pointer;">ESC ✕</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING TAILWIND DEV TOOLBAR -->
+  <div id="hv-dev-toolbar" class="fixed bottom-4 right-4 z-50 flex flex-wrap items-center gap-2 rounded-2xl border border-white/15 bg-slate-950/90 px-3 py-2 text-xs text-slate-100 shadow-2xl backdrop-blur-md">
+    <span class="font-semibold text-violet-300">HehVision Dev</span>
+    <select id="hv-theme-mode" class="rounded-lg border border-white/15 bg-slate-900 px-2 py-1 text-xs text-white">
+      <option value="theme-dark">Ash (theme-dark)</option>
+      <option value="theme-darker">Dark (theme-darker)</option>
+      <option value="theme-midnight">Onyx (theme-midnight)</option>
+      <option value="theme-light">Light (theme-light)</option>
+    </select>
+    <select id="hv-preset-select" class="rounded-lg border border-white/15 bg-slate-900 px-2 py-1 text-xs text-white">
+      <option value="">Default (theme.scss)</option>
+      <option value="/Styles/SatoruTsuki.css">SatoruTsuki</option>
+      <option value="/Styles/Sapphire.css">Sapphire</option>
+      <option value="/Styles/Emerald.css">Emerald</option>
+      <option value="/Styles/Ruby.css">Ruby</option>
+      <option value="/Styles/Amethyst.css">Amethyst</option>
+      <option value="/Styles/Amber.css">Amber</option>
+      <option value="/Styles/Winter.css">Winter</option>
+      <option value="/Styles/Crenshaw.css">Crenshaw</option>
+      <option value="/Styles/Crimsion.css">Crimsion</option>
+      <option value="/Styles/Groovy.css">Groovy</option>
+    </select>
+    <button onclick="toggleLayer('popout')" class="rounded-lg bg-violet-600/80 px-2.5 py-1 font-medium hover:bg-violet-500">Popout</button>
+    <button onclick="toggleLayer('settings')" class="rounded-lg bg-slate-800 px-2.5 py-1 font-medium hover:bg-slate-700">Settings</button>
+  </div>
+
+  <script>
+    function toggleLayer(name) {
+      const el = document.getElementById('hv-' + name);
+      if (el) el.classList.toggle('hidden-panel');
+    }
+
+    document.getElementById('hv-theme-mode').addEventListener('change', (e) => {
+      const html = document.documentElement;
+      html.classList.remove('theme-dark', 'theme-darker', 'theme-midnight', 'theme-light');
+      html.classList.add(e.target.value);
+    });
+
+    document.getElementById('hv-preset-select').addEventListener('change', (e) => {
+      document.getElementById('hv-preset-link').href = e.target.value;
+    });
+
+    // Live-reload via SSE from dev/server.mjs
+    if (location.protocol.startsWith('http')) {
+      const ev = new EventSource('/__reload');
+      ev.onmessage = (msg) => {
+        if (msg.data === 'reload') location.reload();
+      };
+    }
+  </script>
+</body>
+</html>

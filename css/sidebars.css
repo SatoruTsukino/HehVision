@@ -1,0 +1,71 @@
+@keyframes cv-channel-select {
+  from {
+    right: 100%;
+  }
+  to {
+    right: 0;
+  }
+}
+@keyframes cv-card-loading {
+  0% {
+    opacity: 0.66;
+  }
+  50% {
+    opacity: 0.33;
+  }
+  100% {
+    opacity: 0.66;
+  }
+}
+/* GUILDS LIST */
+.appMount_gEkNtR .guilds_pog62O,
+[class*=wrapper_][class*=guilds] {
+  background-color: var(--bubble-color) !important;
+  border-radius: var(--bubble-radius-big);
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  margin-left: 5px;
+  backdrop-filter: brightness(100%) !important;
+}
+
+/* Folder background */
+.appMount_gEkNtR .guilds_pog62O [class*=expandedFolderBackground_] {
+  background-color: var(--bubble-color);
+  filter: brightness(70%);
+}
+
+/* Unread pill */
+.appMount_gEkNtR .guilds_pog62O [class*=pill_] span {
+  background-color: var(--url-color, var(--main-color));
+}
+
+/* CHANNEL LIST */
+[class*=wrapper_].modeSelected_TNyK-N {
+  background-color: var(--channel-background-selected) !important;
+  border-radius: var(--bubble-radius-small);
+}
+
+/* Channels & server header bubble */
+.header_XH4OpX {
+  border-top-left-radius: var(--bubble-radius-big);
+  border-top-right-radius: var(--bubble-radius-big);
+}
+
+.sidebar_pog62O > nav[class*=container_] {
+  border-radius: var(--bubble-radius-big);
+  background-color: var(--bubble-color);
+  margin-top: 10px;
+  margin-left: 5px;
+}
+
+.animatedContainer_XH4OpX {
+  border-top-left-radius: var(--bubble-radius-big) !important;
+  border-top-right-radius: var(--bubble-radius-big) !important;
+}
+
+/* MEMBER LIST */
+.membersWrap_86es0b .members_86es0b {
+  background-color: var(--bubble-color) !important;
+  border-radius: var(--bubble-radius-big);
+  margin: 10px 10px 15px 0;
+}

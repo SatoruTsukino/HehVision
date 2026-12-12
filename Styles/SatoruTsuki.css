@@ -18,7 +18,10 @@
 */
 
 /* Imports */
-@import url("https://satorutsukino.github.io/HehVision/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+@import url("../base.css");
 @import url('https://discordstyles.github.io/RadialStatus/dist/RadialStatus.css'); /* less round colors, the better tbh */
 @import url("https://raw.githack.com/Controlfreak707/Channel-Icons/main/channelicons.theme.css"); /* make chat icons cool, remove uotes to enable */
 @import url("https://discord-custom-covers.github.io/usrbg/snippets/userPopouts.css"); /* USRBG POPOUTS */
@@ -44,7 +47,7 @@
   --texting-color: #A228FF;
 
   /* Alternate + main background */
-   --main-image: url(https://cdn.discordapp.com/attachments/872967492149080065/874044260368924742/girl-staring-out-window-2.gif);
+   --main-image: url("https://raw.githubusercontent.com/SatoruTsukino/HehVision/SatoruTsukino/refactor-update-discord-css/assets/girl-staring-out-window-2.gif");
 /* --main-image: url(https://media.giphy.com/media/vMSXa7KFGx49aeeXhe/source.gif); /* Rolling Casette gif */
 /* --main-image: url(https://cdn.discordapp.com/attachments/872967492149080065/872994863497490493/ponyo-night-ship.gif); /* Ponyo Ship gif  (the flashing tho)*/
 /* --main-image: url(https://cdn.discordapp.com/attachments/872967492149080065/872974273411678328/girl-staring-out-window.gif); /* Girl staring out window vertical gif (default) */
@@ -208,26 +211,26 @@
   /* If you could like leave this alone.. */
   --background-floating: rgba(0, 0, 0, 0);
 }
-.userPopout-2j1gM4 {
+.user-profile-popout {
 	--USRBG-banner-height: 120px !important;
 }
 
 /* mmm fun things */
 
 /* Server unread colors */
-#app-mount .guilds-2JjMmN [class*=pill] span {
+#app-mount .guilds_pog62O [class*=pill] span {
     background-color: SlateBlue;
 }
 
 /* Remove things I don't care about */
-.wrapper-NhbLHG .content-1gYQeQ .actionIcon-2sw4Sl,
+[class*='wrapper_'] [class*='content_'] [class*='actionIcon_'],
 [id="user-context-mention"],
 [id="user-context-call"],
 [id="user-context-note"],
 [id="user-context-block"],
 [id="user-context-remove-friend"],
 [aria-label="Open sticker picker"],
-.setIdentityLink-hOFsMl,
+[class*='setIdentityLink_'],
 [id="message-notebook"],
 [id="message-copyrawmessage-copy-message"],
 [id="message-add-reaction"],
@@ -241,7 +244,7 @@
 }
 
 /* mini menu be like */
-.guildSection-2Zyzy8 > .flex-2S1XBF > svg {
+[class*='guildSection_'] > [class*='flex_'] > svg {
     flex-shrink: 0;
 }
 
@@ -256,12 +259,12 @@
         transform: translateX(0);
     }
 }
-.message-2CShn3 {
+[class*='message_'] {
   animation: slide-up 0.4s ease;
 }
 
 /* bigger channel link */
-.children-3xh0VB .mention.iconMentionText-1_WCtN {
+[class*='children_'] .mention.iconMentionText-1_WCtN {
   padding-left: 1rem !important;
 }
 
@@ -277,7 +280,7 @@
   background-color: rgba(22,18,49,.95);
   animation: slide-in 1s ease;
 }
-#status-picker .item-1OdjEX {
+#status-picker [class*='item_'] {
   margin: 10px;
 }
 
@@ -295,8 +298,8 @@
 }
 
 /* Add :not(#status-picker-game-activity) after each of these :not s if applicable */
-#status-picker .item-1OdjEX:not(#status-picker-custom-status):active,
-#status-picker .item-1OdjEX:not(#status-picker-custom-status).focused-3qFvc8 {
+#status-picker [class*='item_']:not(#status-picker-custom-status):active,
+#status-picker [class*='item_']:not(#status-picker-custom-status)[class*='focused_'] {
   background-color: var(--status-colour);
   animation: slide-up .5s ease; /* Adds animation to the colors so it's less jarring */
 
@@ -304,20 +307,20 @@
 
 
 /* user modal open link button */
-.connectedAccountOpenIcon-1yfBsb {
+[class*='connectedAccountOpenIcon_'] {
   color   : deeppink !important;
   opacity : 1;
 }
 
 /* minimized user list */
-.membersWrap-3NUR2t{
+.membersWrap_86es0b{
   min-width: 0 !important;
 }
-.members-3WRCEx{
+.members_86es0b{
   transition: 250ms ease all;
   width: 61px;
 }
-.membersWrap-3NUR2t:hover .members-3WRCEx{
+.membersWrap_86es0b:hover .members_86es0b{
   width: 240px !important;
 }
 
@@ -328,13 +331,13 @@
 }
 
 /* fix unselected channels */
-.wrapper-NhbLHG.modeConnected-NrO4cP .content-1gYQeQ .mainContent-20q_Hp .name-28HaxV {
+[class*='wrapper_'][class*='modeConnected_'] [class*='content_'] .mainContent-20q_Hp [class*='name_'] {
     color: var(--texting-color);
     text-shadow: 0 0 3px;
 }
 
 /* center emoji */
-.customStatusWithEmoji-Y8lMLP.statusItem-2hiCNB {
+[class*='customStatusWithEmoji_'][class*='statusItem_'] {
     margin-left: 18px !important;
     margin-right: auto !important;
 }
@@ -343,12 +346,12 @@
 
 
 /* user box */
-.container-YkUktl {
+[class*='container_'] {
   height: auto;
 }
 
 /* yes */
-.children-3xh0VB .mention.iconMentionText-1_WCtN {
+[class*='children_'] .mention.iconMentionText-1_WCtN {
   padding-left: 1rem !important;
 }
 
@@ -373,7 +376,7 @@ code {
    right: 50%
 }
 
-.divider-2rZFJK {
+[class*='divider_'] {
     border: none !important;
 }
 
@@ -383,18 +386,18 @@ code {
     text-align: center;
 }
 
-.unreadPill-3nEWYM {
+[class*='unreadPill_'] {
     background-color: var(--background-shading);
     border-radius: 50px;
     color: var(--main-color);
 }
 
-.unreadPill-3nEWYM, .unreadPillCap-2-iI4h {
+[class*='unreadPill_'], .unreadPillCap-2-iI4h {
     position: absolute;
     height: 13px;
 }
 /* remove the box shadow of the date dividers */
-.content-3spvdd {
+[class*='content_'] {
     background: var(--background-shading);
     color: var(--main-color);
     text-transform: uppercase;
@@ -402,6 +405,6 @@ code {
 }
 
 /* Remove red dates on unreada */
-.isUnread-3Lojb- .content-3spvdd {
+.isUnread-3Lojb- [class*='content_'] {
     display: none;
 }

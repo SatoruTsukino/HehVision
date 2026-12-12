@@ -18,7 +18,10 @@
 */
 
 /* required imports */
-@import url("https://crenshaw1312.github.io/CrenVision/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+@import url("../base.css");
 @import url('https://gibbu.github.io/BetterDiscord-Themes/AdjustableServerWidth/base.css');
 @import url("https://discordstyles.github.io/HorizontalServerList/dist/HorizontalServerList.css");
 @import url("https://raw.githack.com/Discord-Theme-Addons/statuspicker-plus/master/src/support/StatusPickerPlus.theme.css");
@@ -203,6 +206,6 @@
 	--custom-status-hover: transparent;
 	--border-radius: var(--bubble-radius-small);
 }
-.userPopout-2j1gM4 {
+.user-profile-popout {
 	--USRBG-banner-height: 120px !important;
 }

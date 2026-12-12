@@ -1,0 +1,77 @@
+@keyframes cv-channel-select {
+  from {
+    right: 100%;
+  }
+  to {
+    right: 0;
+  }
+}
+@keyframes cv-card-loading {
+  0% {
+    opacity: 0.66;
+  }
+  50% {
+    opacity: 0.33;
+  }
+  100% {
+    opacity: 0.66;
+  }
+}
+/* MISC */
+[class*=typeWindows_] {
+  background-color: var(--bubble-color);
+  margin-top: -2px;
+  margin-bottom: 3px;
+}
+
+[class*=submenuPaddingContainer_] [aria-activedescendant^=user-context-invite-to-server] {
+  max-height: 300px !important;
+  overflow-y: scroll;
+}
+
+.divider_SY_P2T [class*=content_] {
+  background-color: var(--bubble-color);
+  color: #fff;
+}
+
+.appMount_gEkNtR [class*=lookOutlined_] {
+  color: #fff;
+  background: transparent;
+  border-color: transparent;
+}
+
+/* UI CLEANUP / DISPLAY NONE */
+.privateChannels_u88IQl .channel_zln_tS[class*=selected_] [class*=layout_]:after {
+  background: none;
+  animation: none;
+}
+
+/* Hide nitro store tab in DMs */
+.privateChannels_u88IQl .channel_zln_tS[href="/store"] {
+  display: none;
+}
+
+/* Hide help button */
+.iconWrapper_ybUK7Z[aria-label=Help] {
+  display: none;
+}
+
+/* Hide edit banner pencil */
+[class*=pencilIcon_] {
+  display: none;
+}
+
+/* Hide 2FA / channel notice */
+.channelNotice_jOZ0iO {
+  display: none;
+}
+
+/* Remove username hover underline */
+[class*=username_][class*=clickable_]:hover {
+  text-decoration: none !important;
+}
+
+/* Hide threads spine */
+[class*=spine_] {
+  display: none;
+}

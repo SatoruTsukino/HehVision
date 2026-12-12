@@ -8,7 +8,10 @@
  */
 
 /* REQUIRED IMPORTS */
-@import url("https://crenshaw1312.github.io/CrenVision/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/main.css");
+@import url("https://clearvision.github.io/ClearVision-v7/betterdiscord.css");
+@import url("https://clearvision.github.io/ClearVision-v7/vencord.css");
+@import url("../base.css");
 
 /* FONTS */
 
@@ -194,6 +197,6 @@
   /* If you could like leave this alone.. */
   --background-floating: rgba(0, 0, 0, 0);
 }
-.userPopout-2j1gM4 {
+.user-profile-popout {
 	--USRBG-banner-height: 120px !important;
 }

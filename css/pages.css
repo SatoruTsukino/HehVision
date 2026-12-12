@@ -1,0 +1,77 @@
+@keyframes cv-channel-select {
+  from {
+    right: 100%;
+  }
+  to {
+    right: 0;
+  }
+}
+@keyframes cv-card-loading {
+  0% {
+    opacity: 0.66;
+  }
+  50% {
+    opacity: 0.33;
+  }
+  100% {
+    opacity: 0.66;
+  }
+}
+/* DMS & FRIENDS */
+.peopleColumn_zrUwGA {
+  margin-right: 10px;
+}
+
+.theme-dark .outer_ERB-Vv {
+  background-color: var(--bubble-color);
+  border-radius: var(--bubble-radius-big);
+}
+.theme-dark .inset_ERB-Vv {
+  border-radius: var(--bubble-radius-small);
+}
+
+.nowPlayingColumn_zrUwGA {
+  background-color: var(--bubble-color);
+  border-radius: var(--bubble-radius-big);
+  margin: 10px 10px 15px 0;
+}
+
+.searchBarComponent_u88IQl {
+  border-radius: var(--bubble-radius-big) !important;
+}
+
+.privateChannels_u88IQl {
+  background-color: var(--bubble-color) !important;
+  border-radius: var(--bubble-radius-big);
+  margin: 10px 0 15px 5px;
+}
+.privateChannels_u88IQl .privateChannelsHeaderContainer_Bce46W [class*=privateChannelRecipientsInviteButtonIcon_], .privateChannels_u88IQl .privateChannelsHeaderContainer_Bce46W [class*=privateChannelRecipientsInviteButtonIcon_]:hover {
+  color: #fff !important;
+}
+
+/* DM selected */
+.privateChannels_u88IQl .channel_zln_tS[class*=selected_] [class*=layout_] {
+  background-color: var(--interactive-active, pink) !important;
+}
+
+[class*=closeIcon_] {
+  color: #fff;
+}
+
+.activityStatusText_zln_tS strong {
+  color: #fff;
+}
+
+/* SETTINGS */
+.standardSidebarView_jnk11m .sidebarRegion_jnk11m .side_6zZYhF {
+  border-radius: var(--bubble-radius-small);
+  margin-top: 10%;
+  background-color: var(--bubble-color) !important;
+}
+
+.contentColumn_jnk11m,
+.contentColumnDefault_jnk11m {
+  background-color: var(--bubble-color);
+  border-radius: var(--bubble-radius-big);
+  margin-top: 45px;
+}

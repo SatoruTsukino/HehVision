@@ -1,0 +1,15 @@
+{
+  "name": "hehvision",
+  "version": "7.0.0",
+  "description": "Bubbly ClearVision v7 pure-CSS preset & theme suite for BetterDiscord and Vencord",
+  "license": "Apache-2.0",
+  "scripts": {
+    "build": "tailwindcss -i dev/dev.input.css -o dev/dev.css",
+    "watch:dev-css": "tailwindcss -i dev/dev.input.css -o dev/dev.css --watch",
+    "dev": "node dev/server.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
