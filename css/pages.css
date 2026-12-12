@@ -93,7 +93,7 @@
 
 /* DM selected */
 [class*='privateChannels_'] [class*='channel_'][class*=selected_] [class*=layout_] {
-  background-color: var(--channel-selected-bg, rgba(124, 107, 168, 0.22)) !important;
+  background-color: var(--interactive-active, pink) !important;
   border-radius: var(--bubble-radius-small) !important;
 }
 

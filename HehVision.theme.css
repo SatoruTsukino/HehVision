@@ -16,29 +16,19 @@
 
 /* Default Preset Variables (ClearVision v7 Compatible) */
 :root {
-  --main-color: #5b4f7a;
-  --hover-color: #6d5f91;
+  --main-color: #7c6ba8;
+  --hover-color: #9383bd;
   --success-color: #5ca48a;
   --danger-color: #b55464;
-  --interactive-active: rgba(124, 107, 168, 0.24);
-  --url-color: #8f82b8;
-
-  /* Calm high-traffic sidebar & text tokens */
-  --channel-selected: rgba(236, 232, 248, 0.95);
-  --channel-selected-bg: rgba(124, 107, 168, 0.22);
-  --channel-unread: #9d90c4;
-  --channel-unread-hover: #b5aad6;
-  --normal-text: #d6d2e4;
-  --muted-text: #8c86a0;
-  --background-shading: rgba(10, 8, 18, 0.58);
-  --card-shading: rgba(16, 13, 28, 0.55);
+  --interactive-active: #c49bbb;
+  --url-color: #a99bd4;
 
   --background-shading-percent: 100%;
   --background-image: url("https://raw.githubusercontent.com/SatoruTsukino/HehVision/SatoruTsukino/refactor-update-discord-css/assets/girl-staring-out-window-2.gif");
   --background-position: center;
   --background-size: cover;
   --background-attachment: fixed;
-  --background-filter: saturate(0.75) brightness(0.85);
+  --background-filter: saturate(0.85) brightness(0.95);
 
   --user-popout-image: var(--background-image);
   --user-popout-position: var(--background-position);
@@ -58,7 +48,7 @@
   --message-other-color: rgba(24, 20, 44, 0.76);
   --message-hover-color: rgba(169, 155, 212, 0.06);
   --chatbar-color: rgba(18, 15, 34, 0.72);
-  --headers-base-color: rgba(226, 222, 240, 0.85);
+  --headers-base-color: rgba(236, 232, 248, 0.9);
   --bubble-radius-big: 20px;
   --bubble-radius-small: 10px;
 }

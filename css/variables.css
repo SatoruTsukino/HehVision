@@ -4,16 +4,16 @@
   --bubble-border: 1px solid rgba(255, 255, 255, 0.06);
   --bubble-radius-big: 20px;
   --bubble-radius-small: 10px;
-  --headers-base-color: rgba(226, 222, 240, 0.85);
+  --headers-base-color: rgba(236, 232, 248, 0.9);
 
   /* Message Bubbles */
   --message-personal-color: rgba(46, 37, 78, 0.76);
   --message-other-color: rgba(24, 20, 44, 0.76);
-  --message-mentioned-color: rgba(143, 130, 184, 0.12);
+  --message-mentioned-color: rgba(169, 155, 212, 0.14);
   --message-hover-color: rgba(169, 155, 212, 0.06);
   --message-max-width: 75%;
   --chat-username-pill-color-other: rgba(24, 20, 44, 0.8);
-  --channel-background-selected: rgba(124, 107, 168, 0.22);
+  --channel-background-selected: rgba(124, 107, 168, 0.35);
   --chatbar-color: rgba(18, 15, 34, 0.72);
   --sticker-size: 120px;
 
