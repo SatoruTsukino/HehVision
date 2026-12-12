@@ -62,3 +62,24 @@ a[href*="support.discord.com"] {
 [class*=spine_] {
   display: none;
 }
+
+/* Vanilla+ Soft Corners (remove sharp rectangular points across UI) */
+[class*='menu_'],
+[class*='popout_'],
+[class*='tooltip_'],
+[class*='modal_'],
+[class*='root_'][class*='container_'],
+[class*='card_'],
+[class*='input_']:not([class*='searchBar_'] *),
+[class*='select_'] {
+  border-radius: var(--bubble-radius-small) !important;
+}
+
+[class*='menu_'] [class*='item_'],
+[class*='tabBar_'] [class*='tab_'] {
+  border-radius: 8px !important;
+}
+
+[class*='button_']:not([class*='close']):not([class*='winButton']) {
+  border-radius: var(--bubble-radius-small) !important;
+}
