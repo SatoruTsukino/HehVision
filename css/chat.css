@@ -349,10 +349,18 @@
   border-radius: var(--bubble-radius-small) !important;
 }
 
-/* Hover gradient */
+/* Soft rounded hover highlight */
+[class*='messageListItem_'] {
+  border-radius: var(--bubble-radius-big) !important;
+  margin-inline: 8px;
+  transition: background 0.15s ease;
+}
+
 [class*='messageListItem_'].selected,
+[class*='messageListItem_']:hover:not([class*='ephemeral_']),
 .mouse-mode.full-motion [class*='messageListItem_']:hover:not([class*='ephemeral_']) {
-  background: linear-gradient(to right, var(--bubble-color), var(--message-hover-color) 5% 95%, var(--bubble-color));
+  background: var(--message-hover-color) !important;
+  border-radius: var(--bubble-radius-big) !important;
 }
 
 /* Transparent inner embeds & chatbar */

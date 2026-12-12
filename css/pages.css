@@ -31,16 +31,26 @@
 }
 
 /* FRIENDS GRID (Native CSS — remove block if undesired) */
+[class*='peopleList_'] [class*='content_'] {
+  display: grid !important;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important;
+  gap: 10px !important;
+  padding: 8px 16px !important;
+  align-items: start;
+}
+
+[class*='peopleList_'] [class*='content_'] > :not([class*='peopleListItem_']) {
+  grid-column: 1 / -1;
+}
+
 [class*='peopleList_'] [class*='peopleListItem_'] {
-  display: inline-flex !important;
-  width: calc(50% - 16px) !important;
+  width: 100% !important;
   height: auto !important;
-  margin: 6px 8px !important;
+  margin: 0 !important;
   padding: 12px !important;
   background-color: rgba(255, 255, 255, 0.04) !important;
   border: var(--bubble-border) !important;
   border-radius: var(--bubble-radius-small) !important;
-  vertical-align: top;
   box-sizing: border-box;
   transition: background-color 0.15s ease;
 }
