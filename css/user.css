@@ -18,40 +18,45 @@
   }
 }
 /* USER PANEL */
-.panels_pog62O {
-  background-color: var(--bubble-color);
+[class*='panels_'] {
+  background-color: var(--bubble-color) !important;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  border-radius: var(--bubble-radius-small);
-  margin: 10px 0 15px 5px;
+  border-radius: var(--bubble-radius-small) !important;
+  overflow: hidden;
+  margin: 6px 0 10px 5px !important;
+}
+
+[class*='panels_'] > [class*='container_'] {
+  background: transparent !important;
 }
 
 /* Fly-in voice/control buttons */
 [class*=container_][class*=panels] [class*=buttons_],
-.panels_pog62O [class*=container_]:nth-last-child(1) [class*=buttons_] {
+[class*='panels_'] [class*=container_]:nth-last-child(1) [class*=buttons_] {
   width: 0;
   opacity: 0;
   pointer-events: none;
   transition: all 0.5s ease-in-out;
 }
 
-.panels_pog62O [class*=container_]:nth-last-child(1):hover [class*=buttons_] {
+[class*='panels_'] [class*=container_]:nth-last-child(1):hover [class*=buttons_] {
   width: auto;
   opacity: 1;
   pointer-events: all;
 }
 
 /* Status picker */
-.appMount_gEkNtR #status-picker {
+[class*='appMount_'] #status-picker {
   margin-bottom: 15%;
   max-width: var(--channels-width);
   backdrop-filter: brightness(90%);
 }
-.appMount_gEkNtR #status-picker [class*=scroller_] {
+[class*='appMount_'] #status-picker [class*=scroller_] {
   margin-left: -10px;
 }
-.appMount_gEkNtR #status-picker #status-picker-custom-status {
+[class*='appMount_'] #status-picker #status-picker-custom-status {
   width: calc(var(--channels-width) - 6px);
   background-color: transparent;
   margin-left: -20px;

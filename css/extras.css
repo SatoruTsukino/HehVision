@@ -18,67 +18,67 @@
   }
 }
 /* CUSTOM USER BUBBLE COLORS */
-[data-author-id="389250862347976705"] .markup_ku1OHH,
+[data-author-id="389250862347976705"] [class*='markup_'],
 [data-author-id="389250862347976705"] [class*=header_] {
   background: rgba(255, 0, 179, 0.3) !important;
 }
 
-[data-author-id="832112307554353152"] .markup_ku1OHH,
+[data-author-id="832112307554353152"] [class*='markup_'],
 [data-author-id="832112307554353152"] [class*=header_] {
   background: rgba(13, 255, 195, 0.368627451) !important;
 }
 
-[data-author-id="622146791659405313"] .markup_ku1OHH,
+[data-author-id="622146791659405313"] [class*='markup_'],
 [data-author-id="622146791659405313"] [class*=header_] {
   background: rgba(230, 125, 34, 0.3490196078) !important;
 }
 
-[data-author-id="511501021336436749"] .markup_ku1OHH,
+[data-author-id="511501021336436749"] [class*='markup_'],
 [data-author-id="511501021336436749"] [class*=header_] {
   background: linear-gradient(90deg, rgba(231, 177, 119, 0.3882352941), rgba(42, 41, 47, 0.3960784314)) !important;
 }
 
-[data-author-id="848041050211614780"] .markup_ku1OHH,
+[data-author-id="848041050211614780"] [class*='markup_'],
 [data-author-id="848041050211614780"] [class*=header_] {
   background: rgba(0, 0, 0, 0.2) !important;
 }
 
-[data-author-id="719421577086894101"] .markup_ku1OHH,
+[data-author-id="719421577086894101"] [class*='markup_'],
 [data-author-id="719421577086894101"] [class*=header_] {
   background: rgba(135, 207, 235, 0.418) !important;
 }
 
-[data-author-id="564071610143866894"] .markup_ku1OHH,
+[data-author-id="564071610143866894"] [class*='markup_'],
 [data-author-id="564071610143866894"] [class*=header_] {
   background: rgba(255, 0, 0, 0.418) !important;
 }
 
-[data-author-id="325421220529045505"] .markup_ku1OHH,
+[data-author-id="325421220529045505"] [class*='markup_'],
 [data-author-id="325421220529045505"] [class*=header_] {
   background: rgba(128, 0, 128, 0.274) !important;
 }
 
-[data-author-id="748529326621982732"] .markup_ku1OHH,
+[data-author-id="748529326621982732"] [class*='markup_'],
 [data-author-id="748529326621982732"] [class*=header_] {
   background: rgba(173, 216, 230, 0.418) !important;
 }
 
-[data-author-id="192760945766957066"] .markup_ku1OHH,
+[data-author-id="192760945766957066"] [class*='markup_'],
 [data-author-id="192760945766957066"] [class*=header_] {
   background: linear-gradient(90deg, rgba(255, 255, 0, 0.5), rgba(144, 238, 144, 0.5)) !important;
 }
 
-[data-author-id="778695359987712042"] .markup_ku1OHH,
+[data-author-id="778695359987712042"] [class*='markup_'],
 [data-author-id="778695359987712042"] [class*=header_] {
   background: rgba(173, 216, 230, 0.5) !important;
 }
 
-[data-author-id="492469919221547018"] .markup_ku1OHH,
+[data-author-id="492469919221547018"] [class*='markup_'],
 [data-author-id="492469919221547018"] [class*=header_] {
   background: rgba(84, 57, 204, 0.431372549) !important;
 }
 
-[data-author-id="291358180787617806"] .markup_ku1OHH,
+[data-author-id="291358180787617806"] [class*='markup_'],
 [data-author-id="291358180787617806"] [class*=header_] {
   background: linear-gradient(90deg, rgba(195, 177, 225, 0.25), rgba(128, 0, 128, 0.25)) !important;
 }
@@ -96,7 +96,7 @@
 }
 
 /* TIMELESS (Optional) */
-.compact_2i8Bfm:not([class*=systemMessage_]) .markup_ku1OHH .timestampInline_2i8Bfm > [aria-label]::after {
+[class*='compact_']:not([class*=systemMessage_]) [class*='markup_'] [class*='timestampInline_'] > [aria-label]::after {
   content: "(edited " attr(aria-label) ")";
   text-transform: lowercase;
   font-size: 0.625rem;
@@ -104,12 +104,12 @@
   line-height: 1;
 }
 
-.compact_2i8Bfm:not([class*=systemMessage_]) .markup_ku1OHH .timestampInline_2i8Bfm .edited_2i8Bfm {
+[class*='compact_']:not([class*=systemMessage_]) [class*='markup_'] [class*='timestampInline_'] [class*='edited_'] {
   display: none;
 }
 
-.compact_2i8Bfm .timestamp_2i8Bfm,
-.cozy_2i8Bfm .timestamp_2i8Bfm[class*=alt_] {
+[class*='compact_'] [class*='timestamp_'],
+[class*='cozy_'] [class*='timestamp_'][class*=alt_] {
   display: none;
 }
 
@@ -118,13 +118,13 @@
   --sidebar-width: 240px;
 }
 
-.chat_z_gUBg.threadSidebarOpen_z_gUBg {
+[class*='chat_'][class*='threadSidebarOpen_'] {
   resize: horizontal;
   min-width: 400px;
   max-width: calc(100vw - var(--sidebar-width) - 72px - 400px);
 }
 
-.chat_z_gUBg:not(.threadSidebarOpen_z_gUBg) {
+[class*='chat_']:not([class*='threadSidebarOpen_']) {
   width: unset !important;
   flex: 1 1 auto;
 }

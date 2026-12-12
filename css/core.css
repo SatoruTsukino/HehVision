@@ -29,31 +29,38 @@
   overflow-y: scroll;
 }
 
-.divider_SY_P2T [class*=content_] {
+[class*='divider_'] [class*=content_] {
   background-color: var(--bubble-color);
   color: #fff;
 }
 
-.appMount_gEkNtR [class*=lookOutlined_] {
+[class*='appMount_'] [class*=lookOutlined_] {
   color: #fff;
   background: transparent;
   border-color: transparent;
 }
 
 /* UI CLEANUP / DISPLAY NONE */
-.privateChannels_u88IQl .channel_zln_tS[class*=selected_] [class*=layout_]:after {
+[class*='privateChannels_'] [class*='channel_'][class*=selected_] [class*=layout_]:after {
   background: none;
   animation: none;
 }
 
-/* Hide nitro store tab in DMs */
-.privateChannels_u88IQl .channel_zln_tS[href="/store"] {
-  display: none;
+/* Hide nitro / shop / quests tabs in DMs */
+[class*='privateChannels_'] a[href="/store"],
+[class*='privateChannels_'] a[href="/shop"],
+[class*='privateChannels_'] a[href*="/quest"],
+[class*='privateChannels_'] [class*='channel_']:has(a[href="/store"]),
+[class*='privateChannels_'] [class*='channel_']:has(a[href="/shop"]),
+[class*='privateChannels_'] [class*='channel_']:has(a[href*="/quest"]) {
+  display: none !important;
 }
 
 /* Hide help button */
-.iconWrapper_ybUK7Z[aria-label=Help] {
-  display: none;
+[class*='toolbar_'] [aria-label="Help"],
+[class*='iconWrapper_'][aria-label="Help"],
+a[href*="support.discord.com"] {
+  display: none !important;
 }
 
 /* Hide edit banner pencil */
@@ -62,7 +69,7 @@
 }
 
 /* Hide 2FA / channel notice */
-.channelNotice_jOZ0iO {
+[class*='channelNotice_'] {
   display: none;
 }
 

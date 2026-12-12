@@ -18,53 +18,52 @@
   }
 }
 /* GUILDS LIST */
-.appMount_gEkNtR .guilds_pog62O,
+[class*='appMount_'] [class*='guilds_'],
 [class*=wrapper_][class*=guilds] {
   background-color: var(--bubble-color) !important;
-  border-radius: var(--bubble-radius-big);
-  border-bottom-right-radius: 0;
-  border-top-right-radius: 0;
-  margin-left: 5px;
+  border-radius: var(--bubble-radius-big) !important;
+  margin: 10px 0 10px 5px !important;
+  overflow: hidden;
   backdrop-filter: brightness(100%) !important;
 }
 
 /* Folder background */
-.appMount_gEkNtR .guilds_pog62O [class*=expandedFolderBackground_] {
+[class*='appMount_'] [class*='guilds_'] [class*=expandedFolderBackground_] {
   background-color: var(--bubble-color);
   filter: brightness(70%);
 }
 
 /* Unread pill */
-.appMount_gEkNtR .guilds_pog62O [class*=pill_] span {
+[class*='appMount_'] [class*='guilds_'] [class*=pill_] span {
   background-color: var(--url-color, var(--main-color));
 }
 
 /* CHANNEL LIST */
-[class*=wrapper_].modeSelected_TNyK-N {
+[class*=wrapper_][class*='modeSelected_'] {
   background-color: var(--channel-background-selected) !important;
   border-radius: var(--bubble-radius-small);
 }
 
 /* Channels & server header bubble */
-.header_XH4OpX {
+[class*='header_'] {
   border-top-left-radius: var(--bubble-radius-big);
   border-top-right-radius: var(--bubble-radius-big);
 }
 
-.sidebar_pog62O > nav[class*=container_] {
+[class*='sidebar_'] > nav[class*=container_] {
   border-radius: var(--bubble-radius-big);
   background-color: var(--bubble-color);
   margin-top: 10px;
   margin-left: 5px;
 }
 
-.animatedContainer_XH4OpX {
+[class*='animatedContainer_'] {
   border-top-left-radius: var(--bubble-radius-big) !important;
   border-top-right-radius: var(--bubble-radius-big) !important;
 }
 
 /* MEMBER LIST */
-.membersWrap_86es0b .members_86es0b {
+[class*='membersWrap_'] [class*='members_'] {
   background-color: var(--bubble-color) !important;
   border-radius: var(--bubble-radius-big);
   margin: 10px 10px 15px 0;
