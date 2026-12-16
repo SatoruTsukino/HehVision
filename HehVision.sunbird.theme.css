@@ -1,0 +1,141 @@
+/**
+ * @name HehVision (Sunbird)
+ * @author SatoruTsukino, Crenshaw#1312
+ * @version 7.0.0
+ * @description Midnight Neon theme for Discord Phoenix (Rust/GPUI) via Sunbird.
+ * @source https://github.com/SatoruTsukino/HehVision
+ */
+
+:root,
+.theme-dark,
+.theme-darker,
+.theme-midnight {
+  /* Corner rounding multiplier (Sunbird) */
+  --radius-scale: 1.6;
+
+  /* Background shader / image (when shader-background is enabled) */
+  --background-image: url("https://raw.githubusercontent.com/SatoruTsukino/HehVision/SatoruTsukino/refactor-update-discord-css/assets/girl-staring-out-window-2.gif");
+
+  /* Core Midnight Neon Surfaces */
+  --bg-1: #0d0a1c;
+  --bg-2: #110d24;
+  --bg-3: #130f26;
+  --bg-4: #191433;
+  --bg-tertiary: #0d0a1c;
+  --bg-secondary: #110d24;
+  --bg-primary: #130f26;
+  --bg-elevated: #1c1638;
+  --bg-base-tertiary: #0d0a1c;
+  --bg-base-secondary: #110d24;
+  --bg-base-primary: #130f26;
+  --bg-surface-raised: #1e173d;
+  --bg-surface-overlay: #181232;
+
+  /* Mana Surface Tokens */
+  --background-base-lowest: #0d0a1c;
+  --background-base-lower: #110d24;
+  --background-base-low: #130f26;
+  --background-surface-high: #191433;
+  --background-surface-higher: #211a42;
+  --background-surface-highest: #2c1d56;
+  --background-tertiary: #0d0a1c;
+  --background-secondary: #110d24;
+  --background-secondary-alt: #16112e;
+  --background-primary: #130f26;
+  --background-floating: #181232;
+
+  /* Chat, Home & Input */
+  --chat-background-default: #130f26;
+  --home-background: #130f26;
+  --chat-input-container-background: #191433;
+  --channeltextarea-background: #191433;
+  --input-background-default: #16112e;
+  --card-background-default: #191433;
+  --card-primary-bg: #191433;
+  --card-secondary-bg: #14102b;
+  --modal-footer-background: #110d24;
+
+  /* Modifiers & Interactive States */
+  --background-modifier-hover: rgba(180, 156, 255, 0.08);
+  --background-modifier-active: rgba(107, 76, 230, 0.22);
+  --background-modifier-selected: rgba(107, 76, 230, 0.28);
+  --background-modifier-accent: rgba(167, 139, 250, 0.16);
+  --background-mod-subtle: rgba(167, 139, 250, 0.08);
+  --background-mod-normal: rgba(167, 139, 250, 0.14);
+  --background-mod-strong: rgba(167, 139, 250, 0.22);
+
+  /* Hairline Neon Borders */
+  --ui-border-color: rgba(167, 139, 250, 0.14);
+  --border-subtle: rgba(167, 139, 250, 0.14);
+  --border-normal: rgba(167, 139, 250, 0.22);
+  --border-faint: rgba(167, 139, 250, 0.08);
+  --border-strong: rgba(167, 139, 250, 0.34);
+  --input-border-default: rgba(167, 139, 250, 0.2);
+  --app-border-frame: rgba(167, 139, 250, 0.16);
+
+  /* Brand & Neon Accents */
+  --accent: #6b4ce6;
+  --accent-color: #6b4ce6;
+  --accent-1: #8265f0;
+  --accent-2: #d96ba8;
+  --brand-experiment: #6b4ce6;
+  --brand-500: #6b4ce6;
+  --brand-560: #7c5ef0;
+  --brand-600: #5a3cd4;
+  --background-brand: #6b4ce6;
+  --focus-primary: #8265f0;
+
+  /* Brand Buttons */
+  --button-filled-brand-background: #6b4ce6;
+  --button-filled-brand-background-hover: #8265f0;
+  --button-filled-brand-background-active: #5a3cd4;
+  --button-filled-brand-text: #f5f2ff;
+
+  /* Controls */
+  --control-primary-background-default: #211a42;
+  --control-primary-background-hover: #2c2257;
+  --control-primary-background-active: #382b6e;
+  --control-primary-text-default: #ebe4ff;
+
+  /* Mentions & Links */
+  --text-brand: #b49cff;
+  --icon-brand: #b49cff;
+  --text-link: #b49cff;
+  --mention-foreground: #cabaff;
+  --mention-background: rgba(107, 76, 230, 0.22);
+
+  /* Typography & Icons */
+  --text-default: #e6e1f7;
+  --text-normal: #e6e1f7;
+  --text-primary: #f3f0ff;
+  --text-strong: #f5f2ff;
+  --text-1: #f5f2ff;
+  --text-2: #e6e1f7;
+  --text-3: #a89ec9;
+  --text-4: #7b7299;
+  --text-muted: #9389b5;
+  --text-subtle: #a89ec9;
+  --header-primary: #f5f2ff;
+  --header-secondary: #b8aed6;
+  --channels-default: #b8aed6;
+  --input-placeholder-text-default: #7b7299;
+
+  --interactive-text-default: #d6cef0;
+  --interactive-text-hover: #f5f2ff;
+  --interactive-text-active: #ffffff;
+  --interactive-text-muted: #7b7299;
+  --interactive-normal: #c7bee6;
+  --interactive-icon-default: #c7bee6;
+  --interactive-icon-hover: #f5f2ff;
+  --interactive-icon-active: #ffffff;
+  --icon-default: #c7bee6;
+  --icon-strong: #f5f2ff;
+  --icon-muted: #7b7299;
+  --icon-subtle: #9389b5;
+
+  /* Status */
+  --status-positive: #36a377;
+  --text-feedback-positive: #52c495;
+  --status-danger: #b83b5e;
+  --text-feedback-critical: #e06386;
+}
