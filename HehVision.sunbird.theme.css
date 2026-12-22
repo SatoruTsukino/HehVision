@@ -4,6 +4,9 @@
  * @version 7.0.0
  * @description Midnight Neon theme for Discord Phoenix (Rust/GPUI) via Sunbird.
  * @source https://github.com/SatoruTsukino/HehVision
+ * @mode dark
+ * @image bg "hehvision-bg-sheet.jpg"
+ * Install: copy this file AND hehvision-bg-sheet.jpg into the Sunbird themes folder; needs the shader-background plugin.
  */
 
 :root,
@@ -17,43 +20,43 @@
   --background-image: url("https://raw.githubusercontent.com/SatoruTsukino/HehVision/SatoruTsukino/refactor-update-discord-css/assets/girl-staring-out-window-2.gif");
 
   /* Core Midnight Neon Surfaces */
-  --bg-1: #0d0a1c;
-  --bg-2: #110d24;
-  --bg-3: #130f26;
-  --bg-4: #191433;
-  --bg-tertiary: #0d0a1c;
-  --bg-secondary: #110d24;
-  --bg-primary: #130f26;
-  --bg-elevated: #1c1638;
-  --bg-base-tertiary: #0d0a1c;
-  --bg-base-secondary: #110d24;
-  --bg-base-primary: #130f26;
-  --bg-surface-raised: #1e173d;
-  --bg-surface-overlay: #181232;
+  --bg-1: rgb(13 10 28 / 8%);
+  --bg-2: rgb(17 13 36 / 8%);
+  --bg-3: rgb(19 15 38 / 8%);
+  --bg-4: rgb(25 20 51 / 8%);
+  --bg-tertiary: rgb(13 10 28 / 8%);
+  --bg-secondary: rgb(17 13 36 / 8%);
+  --bg-primary: rgb(19 15 38 / 8%);
+  --bg-elevated: rgb(28 22 56 / 70%);
+  --bg-base-tertiary: rgb(13 10 28 / 8%);
+  --bg-base-secondary: rgb(17 13 36 / 8%);
+  --bg-base-primary: rgb(19 15 38 / 8%);
+  --bg-surface-raised: rgb(30 23 61 / 70%);
+  --bg-surface-overlay: rgb(24 18 50 / 70%);
 
   /* Mana Surface Tokens */
-  --background-base-lowest: #0d0a1c;
-  --background-base-lower: #110d24;
-  --background-base-low: #130f26;
-  --background-surface-high: #191433;
-  --background-surface-higher: #211a42;
-  --background-surface-highest: #2c1d56;
-  --background-tertiary: #0d0a1c;
-  --background-secondary: #110d24;
-  --background-secondary-alt: #16112e;
-  --background-primary: #130f26;
-  --background-floating: #181232;
+  --background-base-lowest: rgb(13 10 28 / 8%);
+  --background-base-lower: rgb(17 13 36 / 8%);
+  --background-base-low: rgb(19 15 38 / 8%);
+  --background-surface-high: rgb(25 20 51 / 70%);
+  --background-surface-higher: rgb(33 26 66 / 70%);
+  --background-surface-highest: rgb(44 29 86 / 70%);
+  --background-tertiary: rgb(13 10 28 / 8%);
+  --background-secondary: rgb(17 13 36 / 8%);
+  --background-secondary-alt: rgb(22 17 46 / 70%);
+  --background-primary: rgb(19 15 38 / 8%);
+  --background-floating: rgb(24 18 50 / 70%);
 
   /* Chat, Home & Input */
-  --chat-background-default: #130f26;
-  --home-background: #130f26;
-  --chat-input-container-background: #191433;
-  --channeltextarea-background: #191433;
-  --input-background-default: #16112e;
-  --card-background-default: #191433;
-  --card-primary-bg: #191433;
-  --card-secondary-bg: #14102b;
-  --modal-footer-background: #110d24;
+  --chat-background-default: rgb(19 15 38 / 8%);
+  --home-background: rgb(19 15 38 / 8%);
+  --chat-input-container-background: rgb(25 20 51 / 70%);
+  --channeltextarea-background: rgb(25 20 51 / 70%);
+  --input-background-default: rgb(22 17 46 / 70%);
+  --card-background-default: rgb(25 20 51 / 70%);
+  --card-primary-bg: rgb(25 20 51 / 70%);
+  --card-secondary-bg: rgb(20 16 43 / 70%);
+  --modal-footer-background: rgb(17 13 36 / 70%);
 
   /* Modifiers & Interactive States */
   --background-modifier-hover: rgba(180, 156, 255, 0.08);
@@ -138,4 +141,93 @@
   --text-feedback-positive: #52c495;
   --status-danger: #b83b5e;
   --text-feedback-critical: #e06386;
+
+  /* HehVision preset (inlined: Sunbird does not read @import) */
+  --main-color: #6b4ce6;
+  --hover-color: #8265f0;
+  --success-color: #36a377;
+  --danger-color: #b83b5e;
+  --interactive-active: #d96ba8;
+  --url-color: #b49cff;
+  --channel-selected: #f0ebff;
+  --channel-selected-bg: rgba(107, 76, 230, 0.28);
+  --channel-unread: #b49cff;
+  --channel-unread-hover: #cabaff;
+
+  /* Bubble tokens (from css/variables.css) */
+  --bubble-color: rgba(13, 10, 28, 0.76);
+  --bubble-border: 1px solid rgba(167, 139, 250, 0.14);
+  --bubble-radius-big: 20px;
+  --bubble-radius-small: 10px;
+  --headers-base-color: rgba(235, 228, 255, 0.9);
+  --message-personal-color: rgba(44, 29, 86, 0.78);
+  --message-other-color: rgba(19, 15, 38, 0.8);
+  --message-mentioned-color: rgba(107, 76, 230, 0.16);
+  --message-hover-color: rgba(180, 156, 255, 0.06);
+  --message-max-width: 75%;
+  --chat-username-pill-color-other: rgba(19, 15, 38, 0.85);
+  --channel-background-selected: rgba(107, 76, 230, 0.28);
+  --chatbar-color: rgba(13, 10, 28, 0.76);
+  --sticker-size: 120px;
+}
+/* ===== HehVision panels (ported from base.css; Sunbird has #ids only, no var() outside :root) ===== */
+#rail, #channel-list-box, #member-list-aside, #dm-list-box, #user-panels-host, #chat-pane {
+  background: rgba(13, 10, 28, 0.76);
+  border-radius: 20px;
+  border-width: 1px;
+  border-color: rgba(167, 139, 250, 0.4);
+  margin: 10px 5px 10px 5px;
+}
+#channel-list-box, #member-list-aside, #dm-list-box, #user-panels-host { overflow: hidden; }
+/* message bubble + rounded hover highlight */
+#msg {
+  background: rgba(167, 139, 250, 0.14);
+  border-radius: 12px;
+}
+#msg:hover {
+  background: rgba(180, 156, 255, 0.24);
+}
+
+#modal-frame, #profile-popout, #account-popout, #emoji-picker, #gif-picker, #sticker-picker, #soundboard-popout, #popout-frame {
+  background: rgba(13, 10, 28, 0.76);
+  border-radius: 10px;
+  border-width: 1px;
+  border-color: rgba(167, 139, 250, 0.4);
+}
+
+:root {
+  --app-frame-background: rgb(0 0 0 / 0%);
+  --app-frame-border: #00000000;
+  --bg-tertiary: rgb(13 10 28 / 12%);
+  --bg-secondary: rgb(17 13 36 / 8%);
+  --bg-primary: rgb(19 15 38 / 6%);
+}
+
+@shader background {
+  // 8x6 sprite sheet of 48 GIF frames, 300x375 each
+  fn frame(p: vec2f, idx: u32) -> vec3f {
+    let uv = clamp(sunbird_rect_cover(vec2f(300.0, 375.0), p), vec2f(0.0), vec2f(1.0));
+    let cell = vec2f(f32(idx % 8u), f32(idx / 8u));
+    return sunbird_image_bg((cell + uv * 0.98 + vec2f(0.01)) / vec2f(8.0, 6.0)).rgb;
+  }
+
+  fn both(p: vec2f, a: u32, b: u32, m: f32) -> vec3f {
+    return mix(frame(p, a), frame(p, b), m);
+  }
+
+  @fragment
+  fn main(@builtin(position) pos: vec4f) -> @location(0) vec4f {
+    let ft = sunbird.time / 1.2;
+    let i0 = u32(floor(ft)) % 48u;
+    let i1 = (i0 + 1u) % 48u;
+    let m = smoothstep(0.0, 1.0, fract(ft));
+    let r = 14.0;
+    var c = both(pos.xy, i0, i1, m);
+    for (var i = 0; i < 8; i++) {
+      let a = f32(i) * 0.7853982;
+      c += both(pos.xy + vec2f(cos(a), sin(a)) * r, i0, i1, m);
+    }
+    c = c / 9.0;
+    return vec4f(c * 0.45, 1.0);
+  }
 }
