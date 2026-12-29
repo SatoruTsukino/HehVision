@@ -69,7 +69,7 @@
 
   /* Hairline Neon Borders */
   --ui-border-color: rgba(167, 139, 250, 0.14);
-  --border-subtle: rgba(167, 139, 250, 0.14);
+  --border-subtle: #00000000;
   --border-normal: rgba(167, 139, 250, 0.22);
   --border-faint: rgba(167, 139, 250, 0.08);
   --border-strong: rgba(167, 139, 250, 0.34);
@@ -175,10 +175,58 @@
   background: rgba(13, 10, 28, 0.76);
   border-radius: 20px;
   border-width: 1px;
-  border-color: rgba(167, 139, 250, 0.4);
+  border-color: rgba(167, 139, 250, 0.22);
   margin: 10px 5px 10px 5px;
 }
 #channel-list-box, #member-list-aside, #dm-list-box, #user-panels-host { overflow: hidden; }
+/* gaps between sections; parent padding ends the lists above the user + activity panel */
+#rail-nav, #sidebar-nav { padding-bottom: 44px; overflow: hidden; }
+#rail { margin: 10px 8px 0 4px; }
+#channel-list-box, #dm-list-box { margin: 10px 6px 0 8px; }
+#chat-pane { margin: 10px 6px 10px 8px; padding: 8px; }
+
+#guild-header-row { background: rgba(13,10,28,0.76); border-radius: 16px; border-width: 1px; border-color: rgba(167,139,250,0.22); margin: 10px 6px 0 8px; padding: 0 4px; overflow: hidden; }
+#rail { margin: 10px 10px 0 6px; padding: 8px 0; }
+#channel-list-box { padding: 8px 4px; }
+
+/* header bubbles, aligned columns, unread pills inside the rail */
+#guild-header-row, #channel-header { background: rgba(13,10,28,0.76); border-radius: 16px; border-width: 1px; border-color: rgba(167,139,250,0.22); margin: 10px 6px 0 8px; overflow: hidden; }
+#channel-list-box, #user-panels-host { margin-left: 8px; margin-right: 6px; }
+#rail-unread-top, #rail-unread-bottom { background: rgba(87, 77, 135, 0.92); border-width: 1px; border-color: rgba(167,139,250,0.35); padding: 0; height: 24px; width: 62px; }
+#rail-unread-top { border-radius: 12px; margin: 8px 14px 0 4px; }
+#rail-unread-bottom { border-radius: 12px; margin: 0 14px 15px 4px; }
+
+#channels { padding-right: 6px; overflow: hidden; }
+
+#rail-nav { padding-right: 6px; }
+
+/* level: title as wide as the channel list; server list spans title top to list bottom */
+#guild-header-row { margin-right: 1px; }
+#rail-nav { padding-bottom: 48px; }
+#rail { margin-top: 11px; }
+
+/* search box bubble; member list bubble like the chat pane */
+#member-list-aside { margin: 10px 6px 10px 8px; padding: 8px; width: 255px; }
+
+/* search stands alone: no header bar bubble, only the channel name and topic */
+#channel-header { background: transparent; border-width: 0; }
+
+/* one pill built from the header's own pieces (its bar cannot end before the search box) */
+#channel-header-type, #channel-header-title, #channel-header-topic, #tb-threads, #tb-bell, #tb-pins, #tb-members { background: #17122c; height: 32px; border-radius: 0; margin: 0 -4px; padding: 0 8px; }
+#channel-header-type { background: transparent; padding: 0; margin: 0 -4px 0 -4px; }
+#channel-header-title { margin: 0 -16px 0 0; padding: 2px 8px 0 10px; border-top-left-radius: 16px; border-bottom-left-radius: 16px; }
+#channel-header-topic { margin: 0 -18px 0 -4px; padding: 6px 8px 0 8px; }
+#tb-threads { margin-left: -14px; width: 46px; }
+#channel-header-type { border-top-left-radius: 16px; border-bottom-left-radius: 16px; }
+#tb-members { border-top-right-radius: 16px; border-bottom-right-radius: 16px; }
+
+/* no divider beside the member list; body tinted the same as the title bar */
+#side-panel-members { border-width: 0; }
+#app-body { background: transparent; }
+
+/* solid backing so scrolled messages do not show through the composer */
+#composer-backing { background: #17122c; border-radius: 16px; border-width: 1px; border-color: rgba(167,139,250,0.22); }
+
 /* message bubble + rounded hover highlight */
 #msg {
   background: rgba(167, 139, 250, 0.14);
@@ -192,7 +240,7 @@
   background: rgba(13, 10, 28, 0.76);
   border-radius: 10px;
   border-width: 1px;
-  border-color: rgba(167, 139, 250, 0.4);
+  border-color: rgba(167, 139, 250, 0.22);
 }
 
 :root {
